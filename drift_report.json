@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:10:02+00:00",
+ "generated_at": "2026-12-03T15:18:30+00:00",
  "status": "warning",
  "checks": [
   {
@@ -7,28 +7,28 @@
    "check": "range",
    "field": "marketCap",
    "severity": "warning",
-   "detail": "194 of 2250 values outside 1000000000.0..1000000000000000.0 (e.g. 927129700)"
+   "detail": "195 of 2248 values outside 1000000000.0..1000000000000000.0 (e.g. 927129700)"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "beta",
    "severity": "info",
-   "detail": "the single value 1 in 2250 of 2250 rows; not scored today"
+   "detail": "the single value 1 in 2248 of 2248 rows; not scored today"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "returnOnEquity",
    "severity": "info",
-   "detail": "0 or null in 2250 of 2250 rows; not scored today"
+   "detail": "0 or null in 2248 of 2248 rows; not scored today"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "revenueGrowth",
    "severity": "info",
-   "detail": "0 or null in 2250 of 2250 rows; not scored today"
+   "detail": "0 or null in 2248 of 2248 rows; not scored today"
   },
   {
    "source": "marketlens",
@@ -42,7 +42,7 @@
    "check": "gaps_per_report",
    "field": null,
    "severity": "info",
-   "detail": "median 2 gaps per report, 31% of 486 reports have more than 5; yesterday median 2, 31% thin"
+   "detail": "median 2 gaps per report, 35% of 486 reports have more than 5; yesterday median 2, 31% thin"
   }
  ],
  "disabled_fields": [
@@ -53,10 +53,10 @@
  "gaps": {
   "reports": 486,
   "median": 2.0,
-  "p90": 16.0,
+  "p90": 17.0,
   "max": 48,
   "over": 5,
-  "share_over": 0.3128,
+  "share_over": 0.3457,
   "worst": [
    [
     "KWIL.NS",
@@ -67,50 +67,50 @@
     44
    ],
    [
+    "LIQUID1.NS",
+    43
+   ],
+   [
     "VAML.NS",
     41
    ],
    [
     "VEDPOWER.NS",
     40
-   ],
-   [
-    "MEESHO.NS",
-    38
    ]
   ],
   "top_metrics": [
    [
     "benchmark_return_5y",
-    111
+    117
    ],
    [
     "max_drawdown_5y",
-    111
+    117
    ],
    [
     "relative_return_5y",
-    111
+    117
    ],
    [
     "return_5y",
-    111
-   ],
-   [
-    "net_income_source_check",
-    106
+    117
    ],
    [
     "implied_growth_r14_n5",
-    98
+    104
    ],
    [
     "net_income_yoy",
-    90
+    97
    ],
    [
-    "fy_net_income_cagr_3y",
-    75
+    "net_income_source_check",
+    93
+   ],
+   [
+    "revenue",
+    89
    ]
   ]
  }
