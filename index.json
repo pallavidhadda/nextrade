@@ -1,9 +1,9 @@
 {
  "360ONE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:03:49+00:00",
+  "generated_at": "2026-12-04T22:43:31+00:00",
   "ok": true
  },
  "63MOONS.NS": {
@@ -14,38 +14,38 @@
   "ok": true
  },
  "AARTIIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:34:00+00:00",
+  "generated_at": "2026-12-04T23:47:20+00:00",
   "ok": true
  },
  "AARTIPHARM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:08:57+00:00",
+  "generated_at": "2026-12-04T22:54:23+00:00",
   "ok": true
  },
  "ABB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:44:04+00:00",
+  "generated_at": "2026-12-04T22:04:37+00:00",
   "ok": true
  },
  "ABCAPITAL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:53:02+00:00",
+  "generated_at": "2026-12-04T22:21:28+00:00",
   "ok": true
  },
  "ABDL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:31:53+00:00",
+  "generated_at": "2026-12-04T23:42:46+00:00",
   "ok": true
  },
  "ACE.NS": {
@@ -56,59 +56,59 @@
   "ok": true
  },
  "ACMESOLAR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:10:00+00:00",
+  "generated_at": "2026-12-04T22:56:39+00:00",
   "ok": true
  },
  "ACUTAAS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:43:15+00:00",
+  "generated_at": "2026-12-04T22:02:58+00:00",
   "ok": true
  },
  "ADANIENSOL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:30:52+00:00",
+  "generated_at": "2026-12-04T21:36:07+00:00",
   "ok": true
  },
  "ADANIENT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:18:30+00:00",
+  "generated_at": "2026-12-04T21:10:42+00:00",
   "ok": true
  },
  "ADANIGREEN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:36:32+00:00",
+  "generated_at": "2026-12-04T21:48:11+00:00",
   "ok": true
  },
  "ADANIPORTS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:19:10+00:00",
+  "generated_at": "2026-12-04T21:11:07+00:00",
   "ok": true
  },
  "ADANIPOWER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:30:15+00:00",
+  "generated_at": "2026-12-04T21:34:47+00:00",
   "ok": true
  },
  "AEGISLOG.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:49:08+00:00",
+  "generated_at": "2026-12-04T22:15:11+00:00",
   "ok": true
  },
  "AEGISVOPAK.NS": {
@@ -119,24 +119,24 @@
   "ok": true
  },
  "AEQUS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:58:48+00:00",
+  "generated_at": "2026-12-04T22:32:35+00:00",
   "ok": true
  },
  "AEROFLEX.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:48:59+00:00",
+  "generated_at": "2026-12-04T22:14:50+00:00",
   "ok": true
  },
  "AETHER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:23:25+00:00",
+  "generated_at": "2026-12-04T23:24:28+00:00",
   "ok": true
  },
  "AFCONS.NS": {
@@ -147,17 +147,17 @@
   "ok": true
  },
  "AFFLE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:33:15+00:00",
+  "generated_at": "2026-12-04T23:45:42+00:00",
   "ok": true
  },
  "AGARWALEYE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:24:57+00:00",
+  "generated_at": "2026-12-04T23:27:44+00:00",
   "ok": true
  },
  "AGIIL.NS": {
@@ -168,17 +168,17 @@
   "ok": true
  },
  "AHCL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:27:52+00:00",
+  "generated_at": "2026-12-04T23:33:47+00:00",
   "ok": true
  },
  "ALKEM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:14:04+00:00",
+  "generated_at": "2026-12-04T23:05:05+00:00",
   "ok": true
  },
  "AMAGI.NS": {
@@ -189,108 +189,108 @@
   "ok": true
  },
  "AMBER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:47:35+00:00",
+  "generated_at": "2026-12-04T22:12:33+00:00",
   "ok": true
  },
  "AMBUJACEM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:01:23+00:00",
+  "generated_at": "2026-12-04T22:38:10+00:00",
   "ok": true
  },
  "ANANDRATHI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:12:09+00:00",
+  "generated_at": "2026-12-04T23:01:15+00:00",
   "ok": true
  },
  "ANANTRAJ.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:55:55+00:00",
+  "generated_at": "2026-12-04T22:26:33+00:00",
   "ok": true
  },
  "ANGELONE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:44:13+00:00",
+  "generated_at": "2026-12-04T22:04:58+00:00",
   "ok": true
  },
  "ANTELOPUS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:42:30+00:00",
+  "generated_at": "2026-12-04T22:01:23+00:00",
   "ok": true
  },
  "ANTHEM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:20:21+00:00",
+  "generated_at": "2026-12-04T23:17:55+00:00",
   "ok": true
  },
  "ANURAS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:30:18+00:00",
+  "generated_at": "2026-12-04T23:39:04+00:00",
   "ok": true
  },
  "APARINDS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:34:23+00:00",
+  "generated_at": "2026-12-04T21:43:38+00:00",
   "ok": true
  },
  "APLAPOLLO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:46:48+00:00",
+  "generated_at": "2026-12-04T22:10:58+00:00",
   "ok": true
  },
  "APOLLO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:32:33+00:00",
+  "generated_at": "2026-12-04T21:39:43+00:00",
   "ok": true
  },
  "APOLLOHOSP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:19:21+00:00",
+  "generated_at": "2026-12-04T21:11:28+00:00",
   "ok": true
  },
  "ARE&M.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:21:24+00:00",
+  "generated_at": "2026-12-04T23:20:03+00:00",
   "ok": true
  },
  "ASHOKLEY.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:35:47+00:00",
+  "generated_at": "2026-12-04T21:46:21+00:00",
   "ok": true
  },
  "ASIANPAINT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:19:32+00:00",
+  "generated_at": "2026-12-04T21:11:49+00:00",
   "ok": true
  },
  "ASIANTILES.NS": {
@@ -301,94 +301,94 @@
   "ok": true
  },
  "ASKAUTOLTD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:32:02+00:00",
+  "generated_at": "2026-12-04T23:43:06+00:00",
   "ok": true
  },
  "ASTERDM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:39:16+00:00",
+  "generated_at": "2026-12-04T21:54:17+00:00",
   "ok": true
  },
  "ASTRAL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:55:29+00:00",
+  "generated_at": "2026-12-04T22:25:35+00:00",
   "ok": true
  },
  "ASTRAMICRO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:24:38+00:00",
+  "generated_at": "2026-12-04T23:27:05+00:00",
   "ok": true
  },
  "ATGL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:07:54+00:00",
+  "generated_at": "2026-12-04T22:52:12+00:00",
   "ok": true
  },
  "ATHERENERG.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:27:15+00:00",
+  "generated_at": "2026-12-04T21:28:45+00:00",
   "ok": true
  },
  "AUBANK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:41:34+00:00",
+  "generated_at": "2026-12-04T21:59:21+00:00",
   "ok": true
  },
  "AUROPHARMA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:47:53+00:00",
+  "generated_at": "2026-12-04T22:13:16+00:00",
   "ok": true
  },
  "AVALON.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:56:14+00:00",
+  "generated_at": "2026-12-04T22:27:12+00:00",
   "ok": true
  },
  "AWL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:29:42+00:00",
+  "generated_at": "2026-12-04T23:37:37+00:00",
   "ok": true
  },
  "AXISBANK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:19:41+00:00",
+  "generated_at": "2026-12-04T21:12:10+00:00",
   "ok": true
  },
  "AZAD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:39:08+00:00",
+  "generated_at": "2026-12-04T21:53:56+00:00",
   "ok": true
  },
  "BAJAJ-AUTO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:19:51+00:00",
+  "generated_at": "2026-12-04T21:12:32+00:00",
   "ok": true
  },
  "BAJAJCON.NS": {
@@ -399,101 +399,101 @@
   "ok": true
  },
  "BAJAJFINSV.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:20:00+00:00",
+  "generated_at": "2026-12-04T21:12:53+00:00",
   "ok": true
  },
  "BAJAJHIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:14:24+00:00",
+  "generated_at": "2026-12-04T23:05:45+00:00",
   "ok": true
  },
  "BAJAJHLDNG.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:31:16+00:00",
+  "generated_at": "2026-12-04T23:41:23+00:00",
   "ok": true
  },
  "BAJFINANCE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:20:10+00:00",
+  "generated_at": "2026-12-04T21:13:13+00:00",
   "ok": true
  },
  "BALAMINES.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:27:43+00:00",
+  "generated_at": "2026-12-04T23:33:27+00:00",
   "ok": true
  },
  "BALKRISIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:06:58+00:00",
+  "generated_at": "2026-12-04T22:50:13+00:00",
   "ok": true
  },
  "BALRAMCHIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:37:00+00:00",
+  "generated_at": "2026-12-04T21:49:11+00:00",
   "ok": true
  },
  "BALUFORGE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:09:51+00:00",
+  "generated_at": "2026-12-04T22:56:19+00:00",
   "ok": true
  },
  "BANDHANBNK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:39:34+00:00",
+  "generated_at": "2026-12-04T21:54:57+00:00",
   "ok": true
  },
  "BANKBARODA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:40:31+00:00",
+  "generated_at": "2026-12-04T21:56:57+00:00",
   "ok": true
  },
  "BANKINDIA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:05:09+00:00",
+  "generated_at": "2026-12-04T22:46:23+00:00",
   "ok": true
  },
  "BBOX.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:18:31+00:00",
+  "generated_at": "2026-12-04T23:14:10+00:00",
   "ok": true
  },
  "BBTC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:28:20+00:00",
+  "generated_at": "2026-12-04T23:34:41+00:00",
   "ok": true
  },
  "BDL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:45:26+00:00",
+  "generated_at": "2026-12-04T22:07:43+00:00",
   "ok": true
  },
  "BECTORFOOD.NS": {
@@ -504,24 +504,24 @@
   "ok": true
  },
  "BEL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:20:20+00:00",
+  "generated_at": "2026-12-04T21:13:33+00:00",
   "ok": true
  },
  "BELRISE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:09:06+00:00",
+  "generated_at": "2026-12-04T22:54:43+00:00",
   "ok": true
  },
  "BEML.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:11:50+00:00",
+  "generated_at": "2026-12-04T23:00:34+00:00",
   "ok": true
  },
  "BEPL.NS": {
@@ -532,38 +532,38 @@
   "ok": true
  },
  "BHARATFORG.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:38:22+00:00",
+  "generated_at": "2026-12-04T21:52:11+00:00",
   "ok": true
  },
  "BHARTIARTL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:20:29+00:00",
+  "generated_at": "2026-12-04T21:13:53+00:00",
   "ok": true
  },
  "BHEL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:30:24+00:00",
+  "generated_at": "2026-12-04T21:35:07+00:00",
   "ok": true
  },
  "BIOCON.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:56:33+00:00",
+  "generated_at": "2026-12-04T22:27:51+00:00",
   "ok": true
  },
  "BLS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:33:07+00:00",
+  "generated_at": "2026-12-04T23:45:21+00:00",
   "ok": true
  },
  "BLUEJET.NS": {
@@ -574,129 +574,129 @@
   "ok": true
  },
  "BLUESTARCO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:05:46+00:00",
+  "generated_at": "2026-12-04T22:47:37+00:00",
   "ok": true
  },
  "BLUESTONE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:43:43+00:00",
+  "generated_at": "2026-12-04T22:03:57+00:00",
   "ok": true
  },
  "BOSCHLTD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:46:20+00:00",
+  "generated_at": "2026-12-04T22:09:59+00:00",
   "ok": true
  },
  "BPCL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:46:57+00:00",
+  "generated_at": "2026-12-04T22:11:17+00:00",
   "ok": true
  },
  "BRITANNIA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:50:13+00:00",
+  "generated_at": "2026-12-04T22:16:56+00:00",
   "ok": true
  },
  "BSE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:20:38+00:00",
+  "generated_at": "2026-12-04T21:14:14+00:00",
   "ok": true
  },
  "BSOFT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:04:33+00:00",
+  "generated_at": "2026-12-04T22:45:08+00:00",
   "ok": true
  },
  "CAMS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:03:39+00:00",
+  "generated_at": "2026-12-04T22:43:12+00:00",
   "ok": true
  },
  "CANBK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:38:40+00:00",
+  "generated_at": "2026-12-04T21:52:53+00:00",
   "ok": true
  },
  "CAPLIPOINT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:32:29+00:00",
+  "generated_at": "2026-12-04T23:44:03+00:00",
   "ok": true
  },
  "CARTRADE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:53:35+00:00",
+  "generated_at": "2026-12-04T22:22:11+00:00",
   "ok": true
  },
  "CASTROLIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:18:12+00:00",
+  "generated_at": "2026-12-04T23:13:37+00:00",
   "ok": true
  },
  "CDSL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:45:53+00:00",
+  "generated_at": "2026-12-04T22:08:40+00:00",
   "ok": true
  },
  "CELLO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:23:52+00:00",
+  "generated_at": "2026-12-04T23:25:26+00:00",
   "ok": true
  },
  "CEMPRO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:32:57+00:00",
+  "generated_at": "2026-12-04T23:45:00+00:00",
   "ok": true
  },
  "CGCL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:51:46+00:00",
+  "generated_at": "2026-12-04T22:19:28+00:00",
   "ok": true
  },
  "CGPOWER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:36:50+00:00",
+  "generated_at": "2026-12-04T21:48:51+00:00",
   "ok": true
  },
  "CHENNPETRO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:30:34+00:00",
+  "generated_at": "2026-12-04T21:35:27+00:00",
   "ok": true
  },
  "CHOICEIN.NS": {
@@ -707,31 +707,31 @@
   "ok": true
  },
  "CHOLAFIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:34:33+00:00",
+  "generated_at": "2026-12-04T21:43:58+00:00",
   "ok": true
  },
  "CIPLA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:20:47+00:00",
+  "generated_at": "2026-12-04T21:14:34+00:00",
   "ok": true
  },
  "CLEANMAX.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:13:37+00:00",
+  "generated_at": "2026-12-04T23:04:10+00:00",
   "ok": true
  },
  "CMLL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:19:07+00:00",
+  "generated_at": "2026-12-04T23:15:28+00:00",
   "ok": true
  },
  "CMPDI.NS": {
@@ -742,17 +742,17 @@
   "ok": true
  },
  "COALINDIA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:20:56+00:00",
+  "generated_at": "2026-12-04T21:14:54+00:00",
   "ok": true
  },
  "COCHINSHIP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:50:58+00:00",
+  "generated_at": "2026-12-04T22:18:29+00:00",
   "ok": true
  },
  "COFORGE.NS": {
@@ -760,41 +760,43 @@
   "commit": "251a083",
   "error": null,
   "generated_at": "2026-12-03T15:29:39+00:00",
+  "last_attempt": "2026-12-04T21:33:38+00:00",
+  "last_error": "error: filings are for different companies: COFORGE, NUCLEUS",
   "ok": true
  },
  "COHANCE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:26:48+00:00",
+  "generated_at": "2026-12-04T23:31:27+00:00",
   "ok": true
  },
  "COLPAL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:08:12+00:00",
+  "generated_at": "2026-12-04T22:52:52+00:00",
   "ok": true
  },
  "CONCOR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:19:54+00:00",
+  "generated_at": "2026-12-04T23:16:59+00:00",
   "ok": true
  },
  "CPPLUS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:58:57+00:00",
+  "generated_at": "2026-12-04T22:32:51+00:00",
   "ok": true
  },
  "CRAFTSMAN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:22:19+00:00",
+  "generated_at": "2026-12-04T23:22:03+00:00",
   "ok": true
  },
  "CREDITACC.NS": {
@@ -805,38 +807,38 @@
   "ok": true
  },
  "CROMPTON.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:05:00+00:00",
+  "generated_at": "2026-12-04T22:46:02+00:00",
   "ok": true
  },
  "CUB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:19:34+00:00",
+  "generated_at": "2026-12-04T23:16:19+00:00",
   "ok": true
  },
  "CUMMINSIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:36:23+00:00",
+  "generated_at": "2026-12-04T21:47:49+00:00",
   "ok": true
  },
  "CUPID.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:27:24+00:00",
+  "generated_at": "2026-12-04T21:28:59+00:00",
   "ok": true
  },
  "CYIENT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:49:17+00:00",
+  "generated_at": "2026-12-04T22:15:32+00:00",
   "ok": true
  },
  "CYIENTDLM.NS": {
@@ -844,20 +846,22 @@
   "commit": "251a083",
   "error": null,
   "generated_at": "2026-12-03T16:20:03+00:00",
+  "last_attempt": "2026-12-04T23:17:19+00:00",
+  "last_error": "error: filings are for different companies: CYEINTDLM, CYIENTDLM",
   "ok": true
  },
  "DABUR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:13:55+00:00",
+  "generated_at": "2026-12-04T23:04:46+00:00",
   "ok": true
  },
  "DATAPATTNS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:33:54+00:00",
+  "generated_at": "2026-12-04T21:42:45+00:00",
   "ok": true
  },
  "DEEPAKFERT.NS": {
@@ -868,31 +872,31 @@
   "ok": true
  },
  "DEEPAKNTR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:14:42+00:00",
+  "generated_at": "2026-12-04T23:06:24+00:00",
   "ok": true
  },
  "DELHIVERY.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:53:26+00:00",
+  "generated_at": "2026-12-04T22:21:50+00:00",
   "ok": true
  },
  "DELTACORP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:17:53+00:00",
+  "generated_at": "2026-12-04T23:12:58+00:00",
   "ok": true
  },
  "DEVYANI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:35:06+00:00",
+  "generated_at": "2026-12-04T23:49:43+00:00",
   "ok": true
  },
  "DIACABS.NS": {
@@ -903,38 +907,38 @@
   "ok": true
  },
  "DIVISLAB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:29:04+00:00",
+  "generated_at": "2026-12-04T21:32:20+00:00",
   "ok": true
  },
  "DIXON.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:29:30+00:00",
+  "generated_at": "2026-12-04T21:33:18+00:00",
   "ok": true
  },
  "DLF.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:37:27+00:00",
+  "generated_at": "2026-12-04T21:50:09+00:00",
   "ok": true
  },
  "DMART.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:38:13+00:00",
+  "generated_at": "2026-12-04T21:51:51+00:00",
   "ok": true
  },
  "DRREDDY.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:21:05+00:00",
+  "generated_at": "2026-12-04T21:15:14+00:00",
   "ok": true
  },
  "DYCL.NS": {
@@ -945,17 +949,17 @@
   "ok": true
  },
  "E2E.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:21:15+00:00",
+  "generated_at": "2026-12-04T23:19:49+00:00",
   "ok": true
  },
  "EBGNG.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:28:57+00:00",
+  "generated_at": "2026-12-04T23:35:57+00:00",
   "ok": true
  },
  "ECLERX.NS": {
@@ -966,108 +970,108 @@
   "ok": true
  },
  "EDELWEISS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:08:21+00:00",
+  "generated_at": "2026-12-04T22:53:11+00:00",
   "ok": true
  },
  "EICHERMOT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:21:14+00:00",
+  "generated_at": "2026-12-04T21:15:35+00:00",
   "ok": true
  },
  "ELECON.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:11:32+00:00",
+  "generated_at": "2026-12-04T22:59:59+00:00",
   "ok": true
  },
  "EMAMILTD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:24:20+00:00",
+  "generated_at": "2026-12-04T23:26:26+00:00",
   "ok": true
  },
  "EMIL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:54:22+00:00",
+  "generated_at": "2026-12-04T22:23:10+00:00",
   "ok": true
  },
  "EMMVEE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:15:19+00:00",
+  "generated_at": "2026-12-04T23:07:45+00:00",
   "ok": true
  },
  "EMUDHRA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:16:23+00:00",
+  "generated_at": "2026-12-04T23:10:00+00:00",
   "ok": true
  },
  "ENGINERSIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:44:31+00:00",
+  "generated_at": "2026-12-04T22:05:39+00:00",
   "ok": true
  },
  "ENRIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:40:02+00:00",
+  "generated_at": "2026-12-04T21:55:57+00:00",
   "ok": true
  },
  "EPL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:00:28+00:00",
+  "generated_at": "2026-12-04T22:36:07+00:00",
   "ok": true
  },
  "ETERNAL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:21:24+00:00",
+  "generated_at": "2026-12-04T21:15:55+00:00",
   "ok": true
  },
  "EXIDEIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:00:37+00:00",
+  "generated_at": "2026-12-04T22:36:28+00:00",
   "ok": true
  },
  "FACT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:20:30+00:00",
+  "generated_at": "2026-12-04T23:18:14+00:00",
   "ok": true
  },
  "FCL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:59:52+00:00",
+  "generated_at": "2026-12-04T22:34:48+00:00",
   "ok": true
  },
  "FEDERALBNK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:37:36+00:00",
+  "generated_at": "2026-12-04T21:50:29+00:00",
   "ok": true
  },
  "FILATEX.NS": {
@@ -1078,10 +1082,10 @@
   "ok": true
  },
  "FINCABLES.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:43:24+00:00",
+  "generated_at": "2026-12-04T22:03:18+00:00",
   "ok": true
  },
  "FINOPB.NS": {
@@ -1092,73 +1096,73 @@
   "ok": true
  },
  "FIRSTCRY.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:14:33+00:00",
+  "generated_at": "2026-12-04T23:06:05+00:00",
   "ok": true
  },
  "FLUOROCHEM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:15:10+00:00",
+  "generated_at": "2026-12-04T23:07:25+00:00",
   "ok": true
  },
  "FMGOETZE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:13:19+00:00",
+  "generated_at": "2026-12-04T23:03:29+00:00",
   "ok": true
  },
  "FORCEMOT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:54:50+00:00",
+  "generated_at": "2026-12-04T22:24:12+00:00",
   "ok": true
  },
  "FORTIS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:51:55+00:00",
+  "generated_at": "2026-12-04T22:19:48+00:00",
   "ok": true
  },
  "FRACTAL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:35:14+00:00",
+  "generated_at": "2026-12-04T23:50:04+00:00",
   "ok": true
  },
  "FSL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:07:17+00:00",
+  "generated_at": "2026-12-04T22:50:54+00:00",
   "ok": true
  },
  "GABRIEL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:18:21+00:00",
+  "generated_at": "2026-12-04T23:13:51+00:00",
   "ok": true
  },
  "GAIL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:50:49+00:00",
+  "generated_at": "2026-12-04T22:18:10+00:00",
   "ok": true
  },
  "GALLANTT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:06:31+00:00",
+  "generated_at": "2026-12-04T22:49:16+00:00",
   "ok": true
  },
  "GANDHAR.NS": {
@@ -1169,346 +1173,346 @@
   "ok": true
  },
  "GENUSPOWER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:19:44+00:00",
+  "generated_at": "2026-12-04T23:16:39+00:00",
   "ok": true
  },
  "GESHIP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:48:49+00:00",
+  "generated_at": "2026-12-04T22:14:31+00:00",
   "ok": true
  },
  "GLAND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:41:07+00:00",
+  "generated_at": "2026-12-04T21:58:19+00:00",
   "ok": true
  },
  "GLENMARK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:52:13+00:00",
+  "generated_at": "2026-12-04T22:20:26+00:00",
   "ok": true
  },
  "GMDCLTD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:22:39+00:00",
+  "generated_at": "2026-12-04T23:22:45+00:00",
   "ok": true
  },
  "GMMPFAUDLR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:30:46+00:00",
+  "generated_at": "2026-12-04T23:40:13+00:00",
   "ok": true
  },
  "GMRAIRPORT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:54:31+00:00",
+  "generated_at": "2026-12-04T22:23:30+00:00",
   "ok": true
  },
  "GNFC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:31:35+00:00",
+  "generated_at": "2026-12-04T23:42:05+00:00",
   "ok": true
  },
  "GODFRYPHLP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:28:47+00:00",
+  "generated_at": "2026-12-04T23:35:35+00:00",
   "ok": true
  },
  "GODREJCP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:44:40+00:00",
+  "generated_at": "2026-12-04T22:06:01+00:00",
   "ok": true
  },
  "GODREJPROP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:58:39+00:00",
+  "generated_at": "2026-12-04T22:32:15+00:00",
   "ok": true
  },
  "GOODLUCK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:26:39+00:00",
+  "generated_at": "2026-12-04T23:31:08+00:00",
   "ok": true
  },
  "GRANULES.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:10:45+00:00",
+  "generated_at": "2026-12-04T22:58:19+00:00",
   "ok": true
  },
  "GRAPHITE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:43:55+00:00",
+  "generated_at": "2026-12-04T22:04:16+00:00",
   "ok": true
  },
  "GRASIM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:21:33+00:00",
+  "generated_at": "2026-12-04T21:16:15+00:00",
   "ok": true
  },
  "GREAVESCOT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:32:47+00:00",
+  "generated_at": "2026-12-04T23:44:39+00:00",
   "ok": true
  },
  "GROWW.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:27:42+00:00",
+  "generated_at": "2026-12-04T21:29:31+00:00",
   "ok": true
  },
  "GRSE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:00:00+00:00",
+  "generated_at": "2026-12-04T22:35:08+00:00",
   "ok": true
  },
  "GRWRHITECH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:25:24+00:00",
+  "generated_at": "2026-12-04T23:28:33+00:00",
   "ok": true
  },
  "GUJENERGY.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:34:47+00:00",
+  "generated_at": "2026-12-04T23:49:02+00:00",
   "ok": true
  },
  "GVT&D.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:31:10+00:00",
+  "generated_at": "2026-12-04T21:36:48+00:00",
   "ok": true
  },
  "HAL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:29:57+00:00",
+  "generated_at": "2026-12-04T21:34:12+00:00",
   "ok": true
  },
  "HAPPSTMNDS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:20:12+00:00",
+  "generated_at": "2026-12-04T23:17:35+00:00",
   "ok": true
  },
  "HAVELLS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:02:54+00:00",
+  "generated_at": "2026-12-04T22:41:30+00:00",
   "ok": true
  },
  "HBLENGINE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:41:43+00:00",
+  "generated_at": "2026-12-04T21:59:40+00:00",
   "ok": true
  },
  "HCC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:26:10+00:00",
+  "generated_at": "2026-12-04T23:30:07+00:00",
   "ok": true
  },
  "HCLTECH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:21:43+00:00",
+  "generated_at": "2026-12-04T21:16:35+00:00",
   "ok": true
  },
  "HDBFS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:29:15+00:00",
+  "generated_at": "2026-12-04T23:36:36+00:00",
   "ok": true
  },
  "HDFCAMC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:39:44+00:00",
+  "generated_at": "2026-12-04T21:55:17+00:00",
   "ok": true
  },
  "HDFCBANK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:21:52+00:00",
+  "generated_at": "2026-12-04T21:16:54+00:00",
   "ok": true
  },
  "HDFCLIFE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:22:01+00:00",
+  "generated_at": "2026-12-04T21:17:16+00:00",
   "ok": true
  },
  "HDFCSILVER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:17:36+00:00",
+  "generated_at": "2026-12-04T23:12:35+00:00",
   "ok": true
  },
  "HEGAM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:15:37+00:00",
+  "generated_at": "2026-12-04T23:08:22+00:00",
   "ok": true
  },
  "HEROMOTOCO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:32:23+00:00",
+  "generated_at": "2026-12-04T21:39:22+00:00",
   "ok": true
  },
  "HEXT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:29:33+00:00",
+  "generated_at": "2026-12-04T23:37:15+00:00",
   "ok": true
  },
  "HFCL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:33:45+00:00",
+  "generated_at": "2026-12-04T21:42:25+00:00",
   "ok": true
  },
  "HINDALCO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:22:11+00:00",
+  "generated_at": "2026-12-04T21:17:37+00:00",
   "ok": true
  },
  "HINDCOPPER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:28:26+00:00",
+  "generated_at": "2026-12-04T21:31:01+00:00",
   "ok": true
  },
  "HINDPETRO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:42:02+00:00",
+  "generated_at": "2026-12-04T22:00:21+00:00",
   "ok": true
  },
  "HINDUNILVR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:22:20+00:00",
+  "generated_at": "2026-12-04T21:17:58+00:00",
   "ok": true
  },
  "HINDZINC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:32:59+00:00",
+  "generated_at": "2026-12-04T21:40:42+00:00",
   "ok": true
  },
  "HONASA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:06:13+00:00",
+  "generated_at": "2026-12-04T22:48:37+00:00",
   "ok": true
  },
  "HSCL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:33:27+00:00",
+  "generated_at": "2026-12-04T21:41:43+00:00",
   "ok": true
  },
  "HYUNDAI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:47:06+00:00",
+  "generated_at": "2026-12-04T22:11:36+00:00",
   "ok": true
  },
  "IBULLSLTD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:29:05+00:00",
+  "generated_at": "2026-12-04T23:36:15+00:00",
   "ok": true
  },
  "ICICIAMC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:50:32+00:00",
+  "generated_at": "2026-12-04T22:17:38+00:00",
   "ok": true
  },
  "ICICIBANK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:22:29+00:00",
+  "generated_at": "2026-12-04T21:18:19+00:00",
   "ok": true
  },
  "ICICIGI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:47:15+00:00",
+  "generated_at": "2026-12-04T22:11:55+00:00",
   "ok": true
  },
  "ICICILIFE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:13:00+00:00",
+  "generated_at": "2026-12-04T23:02:53+00:00",
   "ok": true
  },
  "ICICIPRULI.NS": {
@@ -1519,24 +1523,24 @@
   "ok": true
  },
  "IDBI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:52:52+00:00",
+  "generated_at": "2026-12-04T22:21:07+00:00",
   "ok": true
  },
  "IDEA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:27:51+00:00",
+  "generated_at": "2026-12-04T21:29:49+00:00",
   "ok": true
  },
  "IDFCFIRSTB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:49:35+00:00",
+  "generated_at": "2026-12-04T22:16:14+00:00",
   "ok": true
  },
  "IEX.NS": {
@@ -1547,143 +1551,143 @@
   "ok": true
  },
  "IFCI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:28:09+00:00",
+  "generated_at": "2026-12-04T21:30:25+00:00",
   "ok": true
  },
  "IIFL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:48:20+00:00",
+  "generated_at": "2026-12-04T22:14:11+00:00",
   "ok": true
  },
  "INDHOTEL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:35:10+00:00",
+  "generated_at": "2026-12-04T21:45:18+00:00",
   "ok": true
  },
  "INDIACEM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:21:52+00:00",
+  "generated_at": "2026-12-04T23:21:04+00:00",
   "ok": true
  },
  "INDIAGLYCO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:30:55+00:00",
+  "generated_at": "2026-12-04T23:40:38+00:00",
   "ok": true
  },
  "INDIANB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:00:19+00:00",
+  "generated_at": "2026-12-04T22:35:47+00:00",
   "ok": true
  },
  "INDIGO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:22:38+00:00",
+  "generated_at": "2026-12-04T21:18:40+00:00",
   "ok": true
  },
  "INDOMIM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:35:29+00:00",
+  "generated_at": "2026-12-04T21:45:57+00:00",
   "ok": true
  },
  "INDUSINDBK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:42:20+00:00",
+  "generated_at": "2026-12-04T22:01:02+00:00",
   "ok": true
  },
  "INDUSTOWER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:40:40+00:00",
+  "generated_at": "2026-12-04T21:57:17+00:00",
   "ok": true
  },
  "INFY.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:22:47+00:00",
+  "generated_at": "2026-12-04T21:19:00+00:00",
   "ok": true
  },
  "INOXGREEN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:30:27+00:00",
+  "generated_at": "2026-12-04T23:39:26+00:00",
   "ok": true
  },
  "INOXINDIA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:18:59+00:00",
+  "generated_at": "2026-12-04T23:15:09+00:00",
   "ok": true
  },
  "INOXWIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:06:40+00:00",
+  "generated_at": "2026-12-04T22:49:36+00:00",
   "ok": true
  },
  "IOC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:57:10+00:00",
+  "generated_at": "2026-12-04T22:29:14+00:00",
   "ok": true
  },
  "IOLCP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:13:28+00:00",
+  "generated_at": "2026-12-04T23:03:50+00:00",
   "ok": true
  },
  "IPCALAB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:12:45+00:00",
+  "generated_at": "2026-12-04T23:02:33+00:00",
   "ok": true
  },
  "IREDA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:24:48+00:00",
+  "generated_at": "2026-12-04T23:27:25+00:00",
   "ok": true
  },
  "IRFC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:15:01+00:00",
+  "generated_at": "2026-12-04T23:07:05+00:00",
   "ok": true
  },
  "ITC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:22:57+00:00",
+  "generated_at": "2026-12-04T21:19:20+00:00",
   "ok": true
  },
  "ITDC.NS": {
@@ -1708,234 +1712,234 @@
   "ok": true
  },
  "JAYNECOIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:34:38+00:00",
+  "generated_at": "2026-12-04T23:48:41+00:00",
   "ok": true
  },
  "JINDALSAW.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:18:49+00:00",
+  "generated_at": "2026-12-04T23:14:49+00:00",
   "ok": true
  },
  "JINDALSTEL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:01:05+00:00",
+  "generated_at": "2026-12-04T22:37:29+00:00",
   "ok": true
  },
  "JINDRILL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:34:10+00:00",
+  "generated_at": "2026-12-04T23:47:40+00:00",
   "ok": true
  },
  "JINDWORLD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:11:03+00:00",
+  "generated_at": "2026-12-04T22:58:58+00:00",
   "ok": true
  },
  "JIOFIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:23:07+00:00",
+  "generated_at": "2026-12-04T21:19:41+00:00",
   "ok": true
  },
  "JPPOWER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:07:26+00:00",
+  "generated_at": "2026-12-04T22:51:14+00:00",
   "ok": true
  },
  "JSFB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:34:29+00:00",
+  "generated_at": "2026-12-04T23:48:20+00:00",
   "ok": true
  },
  "JSL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:24:29+00:00",
+  "generated_at": "2026-12-04T23:26:45+00:00",
   "ok": true
  },
  "JSWENERGY.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:59:06+00:00",
+  "generated_at": "2026-12-04T22:33:09+00:00",
   "ok": true
  },
  "JSWINFRA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:59:15+00:00",
+  "generated_at": "2026-12-04T22:33:28+00:00",
   "ok": true
  },
  "JSWSTEEL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:23:15+00:00",
+  "generated_at": "2026-12-04T21:20:01+00:00",
   "ok": true
  },
  "JUBLFOOD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:02:45+00:00",
+  "generated_at": "2026-12-04T22:41:10+00:00",
   "ok": true
  },
  "JUSTDIAL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:33:51+00:00",
+  "generated_at": "2026-12-04T23:46:59+00:00",
   "ok": true
  },
  "JYOTICNC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:59:33+00:00",
+  "generated_at": "2026-12-04T22:34:09+00:00",
   "ok": true
  },
  "KALYANKJIL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:28:46+00:00",
+  "generated_at": "2026-12-04T21:31:40+00:00",
   "ok": true
  },
  "KARURVYSYA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:05:18+00:00",
+  "generated_at": "2026-12-04T22:46:44+00:00",
   "ok": true
  },
  "KAYNES.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:30:44+00:00",
+  "generated_at": "2026-12-04T21:35:47+00:00",
   "ok": true
  },
  "KEC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:23:16+00:00",
+  "generated_at": "2026-12-04T23:24:08+00:00",
   "ok": true
  },
  "KEI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:34:03+00:00",
+  "generated_at": "2026-12-04T21:42:58+00:00",
   "ok": true
  },
  "KERNEX.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:24:01+00:00",
+  "generated_at": "2026-12-04T23:25:46+00:00",
   "ok": true
  },
  "KFINTECH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:13:10+00:00",
+  "generated_at": "2026-12-04T23:03:10+00:00",
   "ok": true
  },
  "KIRIINDUS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:25:34+00:00",
+  "generated_at": "2026-12-04T23:28:53+00:00",
   "ok": true
  },
  "KIRLOSENG.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:57:45+00:00",
+  "generated_at": "2026-12-04T22:30:23+00:00",
   "ok": true
  },
  "KISSHT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:32:20+00:00",
+  "generated_at": "2026-12-04T23:43:46+00:00",
   "ok": true
  },
  "KOTAKBANK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:23:25+00:00",
+  "generated_at": "2026-12-04T21:20:21+00:00",
   "ok": true
  },
  "KPIGREEN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:21:06+00:00",
+  "generated_at": "2026-12-04T23:19:29+00:00",
   "ok": true
  },
  "KPITTECH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:59:24+00:00",
+  "generated_at": "2026-12-04T22:33:48+00:00",
   "ok": true
  },
  "KROSS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:33:42+00:00",
+  "generated_at": "2026-12-04T23:46:40+00:00",
   "ok": true
  },
  "KSCL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:32:11+00:00",
+  "generated_at": "2026-12-04T23:43:26+00:00",
   "ok": true
  },
  "KTKBANK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:10:36+00:00",
+  "generated_at": "2026-12-04T22:57:58+00:00",
   "ok": true
  },
  "KWIL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:06:49+00:00",
+  "generated_at": "2026-12-04T22:49:57+00:00",
   "ok": true
  },
  "LALPATHLAB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:26:01+00:00",
+  "generated_at": "2026-12-04T23:29:48+00:00",
   "ok": true
  },
  "LANDMARK.NS": {
@@ -1946,87 +1950,87 @@
   "ok": true
  },
  "LAURUSLABS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:29:22+00:00",
+  "generated_at": "2026-12-04T21:32:59+00:00",
   "ok": true
  },
  "LENSKART.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:28:00+00:00",
+  "generated_at": "2026-12-04T21:30:08+00:00",
   "ok": true
  },
  "LGEINDIA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:58:21+00:00",
+  "generated_at": "2026-12-04T22:31:42+00:00",
   "ok": true
  },
  "LICHSGFIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:43:33+00:00",
+  "generated_at": "2026-12-04T22:03:37+00:00",
   "ok": true
  },
  "LICI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:29:48+00:00",
+  "generated_at": "2026-12-04T21:33:53+00:00",
   "ok": true
  },
  "LIQUID1.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:57:36+00:00",
+  "generated_at": "2026-12-04T22:30:12+00:00",
   "ok": true
  },
  "LIQUIDADD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:17:45+00:00",
+  "generated_at": "2026-12-04T23:12:48+00:00",
   "ok": true
  },
  "LIQUIDCASE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:35:38+00:00",
+  "generated_at": "2026-12-04T21:46:11+00:00",
   "ok": true
  },
  "LIQUIDPLUS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:25:06+00:00",
+  "generated_at": "2026-12-04T23:28:03+00:00",
   "ok": true
  },
  "LLOYDSENGG.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:00:10+00:00",
+  "generated_at": "2026-12-04T22:35:27+00:00",
   "ok": true
  },
  "LLOYDSME.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:10:08+00:00",
+  "generated_at": "2026-12-04T22:56:58+00:00",
   "ok": true
  },
  "LODHA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:42:12+00:00",
+  "generated_at": "2026-12-04T22:00:42+00:00",
   "ok": true
  },
  "LOTUSDEV.NS": {
@@ -2037,108 +2041,108 @@
   "ok": true
  },
  "LT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:23:34+00:00",
+  "generated_at": "2026-12-04T21:20:43+00:00",
   "ok": true
  },
  "LTF.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:45:17+00:00",
+  "generated_at": "2026-12-04T22:07:23+00:00",
   "ok": true
  },
  "LTFOODS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:28:10+00:00",
+  "generated_at": "2026-12-04T23:34:20+00:00",
   "ok": true
  },
  "LTM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:38:58+00:00",
+  "generated_at": "2026-12-04T21:53:35+00:00",
   "ok": true
  },
  "LTTS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:02:26+00:00",
+  "generated_at": "2026-12-04T22:40:31+00:00",
   "ok": true
  },
  "LUMAXTECH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:25:15+00:00",
+  "generated_at": "2026-12-04T23:28:13+00:00",
   "ok": true
  },
  "LUPIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:41:53+00:00",
+  "generated_at": "2026-12-04T22:00:00+00:00",
   "ok": true
  },
  "M&M.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:23:43+00:00",
+  "generated_at": "2026-12-04T21:21:03+00:00",
   "ok": true
  },
  "M&MFIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:09:24+00:00",
+  "generated_at": "2026-12-04T22:55:22+00:00",
   "ok": true
  },
  "MAHABANK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:56:51+00:00",
+  "generated_at": "2026-12-04T22:28:32+00:00",
   "ok": true
  },
  "MANAPPURAM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:41:25+00:00",
+  "generated_at": "2026-12-04T21:59:00+00:00",
   "ok": true
  },
  "MANINDS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:02:35+00:00",
+  "generated_at": "2026-12-04T22:40:50+00:00",
   "ok": true
  },
  "MANKIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:53:44+00:00",
+  "generated_at": "2026-12-04T22:22:31+00:00",
   "ok": true
  },
  "MANORAMA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:08:31+00:00",
+  "generated_at": "2026-12-04T22:53:31+00:00",
   "ok": true
  },
  "MANYAVAR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:23:34+00:00",
+  "generated_at": "2026-12-04T23:24:48+00:00",
   "ok": true
  },
  "MAPMYINDIA.NS": {
@@ -2149,94 +2153,94 @@
   "ok": true
  },
  "MARICO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:51:36+00:00",
+  "generated_at": "2026-12-04T22:19:08+00:00",
   "ok": true
  },
  "MARINE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:18:03+00:00",
+  "generated_at": "2026-12-04T23:13:17+00:00",
   "ok": true
  },
  "MARKSANS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:02:08+00:00",
+  "generated_at": "2026-12-04T22:39:52+00:00",
   "ok": true
  },
  "MARSONS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:28:39+00:00",
+  "generated_at": "2026-12-04T23:35:19+00:00",
   "ok": true
  },
  "MARUTI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:23:52+00:00",
+  "generated_at": "2026-12-04T21:21:23+00:00",
   "ok": true
  },
  "MAXHEALTH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:24:02+00:00",
+  "generated_at": "2026-12-04T21:21:44+00:00",
   "ok": true
  },
  "MAZDOCK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:40:22+00:00",
+  "generated_at": "2026-12-04T21:56:37+00:00",
   "ok": true
  },
  "MCX.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:27:33+00:00",
+  "generated_at": "2026-12-04T21:29:19+00:00",
   "ok": true
  },
  "MEESHO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:30:06+00:00",
+  "generated_at": "2026-12-04T21:34:31+00:00",
   "ok": true
  },
  "MFSL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:48:02+00:00",
+  "generated_at": "2026-12-04T22:13:37+00:00",
   "ok": true
  },
  "MIDHANI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:09:33+00:00",
+  "generated_at": "2026-12-04T22:55:42+00:00",
   "ok": true
  },
  "MOBIKWIK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:57:55+00:00",
+  "generated_at": "2026-12-04T22:30:43+00:00",
   "ok": true
  },
  "MOREPENLAB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:37:18+00:00",
+  "generated_at": "2026-12-04T21:49:50+00:00",
   "ok": true
  },
  "MOSCHIP.NS": {
@@ -2247,31 +2251,31 @@
   "ok": true
  },
  "MOTHERSON.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:36:41+00:00",
+  "generated_at": "2026-12-04T21:48:31+00:00",
   "ok": true
  },
  "MOTILALOFS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:03:21+00:00",
+  "generated_at": "2026-12-04T22:42:31+00:00",
   "ok": true
  },
  "MOTISONS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:06:04+00:00",
+  "generated_at": "2026-12-04T22:48:17+00:00",
   "ok": true
  },
  "MPHASIS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:54:41+00:00",
+  "generated_at": "2026-12-04T22:23:51+00:00",
   "ok": true
  },
  "MRF.NS": {
@@ -2282,129 +2286,129 @@
   "ok": true
  },
  "MRPL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:35:01+00:00",
+  "generated_at": "2026-12-04T21:44:58+00:00",
   "ok": true
  },
  "MSUMI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:29:51+00:00",
+  "generated_at": "2026-12-04T23:37:58+00:00",
   "ok": true
  },
  "MTARTECH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:01:59+00:00",
+  "generated_at": "2026-12-04T22:39:32+00:00",
   "ok": true
  },
  "MUTHOOTFIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:34:52+00:00",
+  "generated_at": "2026-12-04T21:44:38+00:00",
   "ok": true
  },
  "NAM-INDIA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:55:38+00:00",
+  "generated_at": "2026-12-04T22:25:54+00:00",
   "ok": true
  },
  "NATIONALUM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:37:09+00:00",
+  "generated_at": "2026-12-04T21:49:30+00:00",
   "ok": true
  },
  "NAUKRI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:38:49+00:00",
+  "generated_at": "2026-12-04T21:53:15+00:00",
   "ok": true
  },
  "NAVINFLUOR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:42:48+00:00",
+  "generated_at": "2026-12-04T22:02:02+00:00",
   "ok": true
  },
  "NAZARA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:13:46+00:00",
+  "generated_at": "2026-12-04T23:04:26+00:00",
   "ok": true
  },
  "NBCC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:34:20+00:00",
+  "generated_at": "2026-12-04T23:47:59+00:00",
   "ok": true
  },
  "NEOGEN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:30:09+00:00",
+  "generated_at": "2026-12-04T23:38:44+00:00",
   "ok": true
  },
  "NESTLEIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:24:11+00:00",
+  "generated_at": "2026-12-04T21:22:04+00:00",
   "ok": true
  },
  "NETWEB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:26:58+00:00",
+  "generated_at": "2026-12-04T21:28:05+00:00",
   "ok": true
  },
  "NEULANDLAB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:47:43+00:00",
+  "generated_at": "2026-12-04T22:12:53+00:00",
   "ok": true
  },
  "NEWGEN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:27:06+00:00",
+  "generated_at": "2026-12-04T23:32:08+00:00",
   "ok": true
  },
  "NH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:31:07+00:00",
+  "generated_at": "2026-12-04T23:41:00+00:00",
   "ok": true
  },
  "NHPC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:12:36+00:00",
+  "generated_at": "2026-12-04T23:02:13+00:00",
   "ok": true
  },
  "NIACL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:46:02+00:00",
+  "generated_at": "2026-12-04T22:09:19+00:00",
   "ok": true
  },
  "NLCINDIA.NS": {
@@ -2415,24 +2419,24 @@
   "ok": true
  },
  "NMDC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:55:19+00:00",
+  "generated_at": "2026-12-04T22:25:14+00:00",
   "ok": true
  },
  "NTPC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:24:20+00:00",
+  "generated_at": "2026-12-04T21:22:24+00:00",
   "ok": true
  },
  "NUVAMA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:16:31+00:00",
+  "generated_at": "2026-12-04T23:10:19+00:00",
   "ok": true
  },
  "NUVOCO.NS": {
@@ -2443,38 +2447,38 @@
   "ok": true
  },
  "NYKAA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:42:39+00:00",
+  "generated_at": "2026-12-04T22:01:43+00:00",
   "ok": true
  },
  "OBEROIRLTY.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:11:22+00:00",
+  "generated_at": "2026-12-04T22:59:40+00:00",
   "ok": true
  },
  "OFSS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:35:20+00:00",
+  "generated_at": "2026-12-04T21:45:38+00:00",
   "ok": true
  },
  "OIL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:01:32+00:00",
+  "generated_at": "2026-12-04T22:38:31+00:00",
   "ok": true
  },
  "OLAELEC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:32:50+00:00",
+  "generated_at": "2026-12-04T21:40:23+00:00",
   "ok": true
  },
  "OLECTRA.NS": {
@@ -2485,73 +2489,73 @@
   "ok": true
  },
  "OMNI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:58:30+00:00",
+  "generated_at": "2026-12-04T22:31:59+00:00",
   "ok": true
  },
  "ONESOURCE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:15:28+00:00",
+  "generated_at": "2026-12-04T23:08:01+00:00",
   "ok": true
  },
  "ONGC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:24:29+00:00",
+  "generated_at": "2026-12-04T21:22:44+00:00",
   "ok": true
  },
  "OPTIEMUS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:16:13+00:00",
+  "generated_at": "2026-12-04T23:09:40+00:00",
   "ok": true
  },
  "PAGEIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:08:03+00:00",
+  "generated_at": "2026-12-04T22:52:32+00:00",
   "ok": true
  },
  "PAISALO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:03:30+00:00",
+  "generated_at": "2026-12-04T22:42:51+00:00",
   "ok": true
  },
  "PARADEEP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:20:39+00:00",
+  "generated_at": "2026-12-04T23:18:34+00:00",
   "ok": true
  },
  "PARAS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:46:11+00:00",
+  "generated_at": "2026-12-04T22:09:39+00:00",
   "ok": true
  },
  "PATANJALI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:45:44+00:00",
+  "generated_at": "2026-12-04T22:08:20+00:00",
   "ok": true
  },
  "PAYTM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:27:07+00:00",
+  "generated_at": "2026-12-04T21:28:25+00:00",
   "ok": true
  },
  "PCBL.NS": {
@@ -2562,213 +2566,213 @@
   "ok": true
  },
  "PCJEWELLER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:26:48+00:00",
+  "generated_at": "2026-12-04T21:27:44+00:00",
   "ok": true
  },
  "PERSISTENT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:32:05+00:00",
+  "generated_at": "2026-12-04T21:38:44+00:00",
   "ok": true
  },
  "PETRONET.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:22:28+00:00",
+  "generated_at": "2026-12-04T23:22:24+00:00",
   "ok": true
  },
  "PFC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:32:41+00:00",
+  "generated_at": "2026-12-04T21:40:03+00:00",
   "ok": true
  },
  "PFOCUS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:07:07+00:00",
+  "generated_at": "2026-12-04T22:50:34+00:00",
   "ok": true
  },
  "PGEL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:05:54+00:00",
+  "generated_at": "2026-12-04T22:47:57+00:00",
   "ok": true
  },
  "PHOENIXLTD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:09:15+00:00",
+  "generated_at": "2026-12-04T22:55:02+00:00",
   "ok": true
  },
  "PIDILITIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:54:13+00:00",
+  "generated_at": "2026-12-04T22:22:51+00:00",
   "ok": true
  },
  "PIIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:15:46+00:00",
+  "generated_at": "2026-12-04T23:08:42+00:00",
   "ok": true
  },
  "PINELABS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:28:18+00:00",
+  "generated_at": "2026-12-04T21:30:45+00:00",
   "ok": true
  },
  "PIRAMALFIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:11:41+00:00",
+  "generated_at": "2026-12-04T23:00:20+00:00",
   "ok": true
  },
  "PNB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:40:49+00:00",
+  "generated_at": "2026-12-04T21:57:37+00:00",
   "ok": true
  },
  "PNBHOUSING.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:57:28+00:00",
+  "generated_at": "2026-12-04T22:29:53+00:00",
   "ok": true
  },
  "PNGSREVA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:25:52+00:00",
+  "generated_at": "2026-12-04T23:29:32+00:00",
   "ok": true
  },
  "POLICYBZR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:29:13+00:00",
+  "generated_at": "2026-12-04T21:32:39+00:00",
   "ok": true
  },
  "POLYCAB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:31:56+00:00",
+  "generated_at": "2026-12-04T21:38:24+00:00",
   "ok": true
  },
  "POONAWALLA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:00:56+00:00",
+  "generated_at": "2026-12-04T22:37:08+00:00",
   "ok": true
  },
  "POWERGRID.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:24:39+00:00",
+  "generated_at": "2026-12-04T21:23:04+00:00",
   "ok": true
  },
  "POWERINDIA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:31:01+00:00",
+  "generated_at": "2026-12-04T21:36:28+00:00",
   "ok": true
  },
  "PPLPHARMA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:50:04+00:00",
+  "generated_at": "2026-12-04T22:16:35+00:00",
   "ok": true
  },
  "PREMIERENE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:01:40+00:00",
+  "generated_at": "2026-12-04T22:38:51+00:00",
   "ok": true
  },
  "PRESTIGE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:12:18+00:00",
+  "generated_at": "2026-12-04T23:01:34+00:00",
   "ok": true
  },
  "PROTEAN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:29:23+00:00",
+  "generated_at": "2026-12-04T23:36:55+00:00",
   "ok": true
  },
  "PTCIL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:10:54+00:00",
+  "generated_at": "2026-12-04T22:58:38+00:00",
   "ok": true
  },
  "PVRINOX.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:04:51+00:00",
+  "generated_at": "2026-12-04T22:45:42+00:00",
   "ok": true
  },
  "PWL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:45:36+00:00",
+  "generated_at": "2026-12-04T22:08:03+00:00",
   "ok": true
  },
  "QPOWER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:33:24+00:00",
+  "generated_at": "2026-12-04T23:46:01+00:00",
   "ok": true
  },
  "QUADFUTURE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:22:01+00:00",
+  "generated_at": "2026-12-04T23:21:25+00:00",
   "ok": true
  },
  "RADICO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:47:25+00:00",
+  "generated_at": "2026-12-04T22:12:14+00:00",
   "ok": true
  },
  "RAIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:01:50+00:00",
+  "generated_at": "2026-12-04T22:39:11+00:00",
   "ok": true
  },
  "RAMCOSYS.NS": {
@@ -2779,59 +2783,59 @@
   "ok": true
  },
  "RATNAVEER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:38:04+00:00",
+  "generated_at": "2026-12-04T21:51:35+00:00",
   "ok": true
  },
  "RAYMOND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:34:12+00:00",
+  "generated_at": "2026-12-04T21:43:18+00:00",
   "ok": true
  },
  "RAYMONDREL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:08:39+00:00",
+  "generated_at": "2026-12-04T22:53:51+00:00",
   "ok": true
  },
  "RBA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:06:21+00:00",
+  "generated_at": "2026-12-04T22:48:56+00:00",
   "ok": true
  },
  "RBLBANK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:44:22+00:00",
+  "generated_at": "2026-12-04T22:05:18+00:00",
   "ok": true
  },
  "RECLTD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:39:25+00:00",
+  "generated_at": "2026-12-04T21:54:37+00:00",
   "ok": true
  },
  "REDINGTON.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:36:14+00:00",
+  "generated_at": "2026-12-04T21:47:29+00:00",
   "ok": true
  },
  "RELIANCE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:24:47+00:00",
+  "generated_at": "2026-12-04T21:23:25+00:00",
   "ok": true
  },
  "RITES.NS": {
@@ -2842,17 +2846,17 @@
   "ok": true
  },
  "RKFORGE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:16:59+00:00",
+  "generated_at": "2026-12-04T23:11:19+00:00",
   "ok": true
  },
  "ROLEXRINGS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:18:40+00:00",
+  "generated_at": "2026-12-04T23:14:30+00:00",
   "ok": true
  },
  "ROUTE.NS": {
@@ -2863,150 +2867,150 @@
   "ok": true
  },
  "RPOWER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:27:15+00:00",
+  "generated_at": "2026-12-04T23:32:27+00:00",
   "ok": true
  },
  "RRKABEL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:55:08+00:00",
+  "generated_at": "2026-12-04T22:24:53+00:00",
   "ok": true
  },
  "RSYSTEMS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:05:36+00:00",
+  "generated_at": "2026-12-04T22:47:17+00:00",
   "ok": true
  },
  "RUBICON.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:28:01+00:00",
+  "generated_at": "2026-12-04T23:34:02+00:00",
   "ok": true
  },
  "RVNL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:04:25+00:00",
+  "generated_at": "2026-12-04T22:44:48+00:00",
   "ok": true
  },
  "SAGILITY.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:51:27+00:00",
+  "generated_at": "2026-12-04T22:18:49+00:00",
   "ok": true
  },
  "SAIL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:31:39+00:00",
+  "generated_at": "2026-12-04T21:37:50+00:00",
   "ok": true
  },
  "SAILIFE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:03:58+00:00",
+  "generated_at": "2026-12-04T22:43:51+00:00",
   "ok": true
  },
  "SAMBHV.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:22:10+00:00",
+  "generated_at": "2026-12-04T23:21:44+00:00",
   "ok": true
  },
  "SAMMAANCAP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:04:16+00:00",
+  "generated_at": "2026-12-04T22:44:28+00:00",
   "ok": true
  },
  "SANSERA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:00:47+00:00",
+  "generated_at": "2026-12-04T22:36:48+00:00",
   "ok": true
  },
  "SBC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:16:04+00:00",
+  "generated_at": "2026-12-04T23:09:21+00:00",
   "ok": true
  },
  "SBCL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:21:33+00:00",
+  "generated_at": "2026-12-04T23:20:23+00:00",
   "ok": true
  },
  "SBICARD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:56:42+00:00",
+  "generated_at": "2026-12-04T22:28:12+00:00",
   "ok": true
  },
  "SBIFUNDS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:08:49+00:00",
+  "generated_at": "2026-12-04T22:54:08+00:00",
   "ok": true
  },
  "SBILIFE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:24:57+00:00",
+  "generated_at": "2026-12-04T21:23:46+00:00",
   "ok": true
  },
  "SBIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:25:05+00:00",
+  "generated_at": "2026-12-04T21:24:04+00:00",
   "ok": true
  },
  "SCI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:11:13+00:00",
+  "generated_at": "2026-12-04T22:59:19+00:00",
   "ok": true
  },
  "SEDEMAC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:20:48+00:00",
+  "generated_at": "2026-12-04T23:18:53+00:00",
   "ok": true
  },
  "SHADOWFAX.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:50:40+00:00",
+  "generated_at": "2026-12-04T22:17:54+00:00",
   "ok": true
  },
  "SHAILY.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:27:25+00:00",
+  "generated_at": "2026-12-04T23:32:48+00:00",
   "ok": true
  },
  "SHAKTIPUMP.NS": {
@@ -3017,94 +3021,94 @@
   "ok": true
  },
  "SHAREINDIA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:17:27+00:00",
+  "generated_at": "2026-12-04T23:12:15+00:00",
   "ok": true
  },
  "SHILPAMED.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:46:39+00:00",
+  "generated_at": "2026-12-04T22:10:38+00:00",
   "ok": true
  },
  "SHREECEM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:12:00+00:00",
+  "generated_at": "2026-12-04T23:00:55+00:00",
   "ok": true
  },
  "SHREEJISPG.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:09:42+00:00",
+  "generated_at": "2026-12-04T22:56:01+00:00",
   "ok": true
  },
  "SHRINGARMS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:17:19+00:00",
+  "generated_at": "2026-12-04T23:11:58+00:00",
   "ok": true
  },
  "SHRIRAMFIN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:25:15+00:00",
+  "generated_at": "2026-12-04T21:24:25+00:00",
   "ok": true
  },
  "SHYAMMETL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:23:43+00:00",
+  "generated_at": "2026-12-04T23:25:07+00:00",
   "ok": true
  },
  "SIEMENS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:56:24+00:00",
+  "generated_at": "2026-12-04T22:27:31+00:00",
   "ok": true
  },
  "SKIPPER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:25:43+00:00",
+  "generated_at": "2026-12-04T23:29:13+00:00",
   "ok": true
  },
  "SMCGLOBAL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:16:40+00:00",
+  "generated_at": "2026-12-04T23:10:39+00:00",
   "ok": true
  },
  "SMLMAH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:20:56+00:00",
+  "generated_at": "2026-12-04T23:19:08+00:00",
   "ok": true
  },
  "SOLARINDS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:31:19+00:00",
+  "generated_at": "2026-12-04T21:37:08+00:00",
   "ok": true
  },
  "SONACOMS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:38:31+00:00",
+  "generated_at": "2026-12-04T21:52:33+00:00",
   "ok": true
  },
  "SONATSOFTW.NS": {
@@ -3115,108 +3119,108 @@
   "ok": true
  },
  "SOTL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:26:30+00:00",
+  "generated_at": "2026-12-04T23:30:48+00:00",
   "ok": true
  },
  "SOUTHBANK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:14:52+00:00",
+  "generated_at": "2026-12-04T23:06:44+00:00",
   "ok": true
  },
  "SRF.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:15:55+00:00",
+  "generated_at": "2026-12-04T23:09:01+00:00",
   "ok": true
  },
  "SSWL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:01:14+00:00",
+  "generated_at": "2026-12-04T22:37:50+00:00",
   "ok": true
  },
  "STAR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:34:56+00:00",
+  "generated_at": "2026-12-04T23:49:22+00:00",
   "ok": true
  },
  "STLTECH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:44:59+00:00",
+  "generated_at": "2026-12-04T22:06:43+00:00",
   "ok": true
  },
  "STYLEBAAZA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:29:59+00:00",
+  "generated_at": "2026-12-04T23:38:20+00:00",
   "ok": true
  },
  "SUNPHARMA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:25:24+00:00",
+  "generated_at": "2026-12-04T21:24:45+00:00",
   "ok": true
  },
  "SUNTV.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:07:44+00:00",
+  "generated_at": "2026-12-04T22:51:52+00:00",
   "ok": true
  },
  "SUPREMEIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:17:09+00:00",
+  "generated_at": "2026-12-04T23:11:38+00:00",
   "ok": true
  },
  "SUZLON.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:34:42+00:00",
+  "generated_at": "2026-12-04T21:44:17+00:00",
   "ok": true
  },
  "SWANCORP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:26:57+00:00",
+  "generated_at": "2026-12-04T23:31:48+00:00",
   "ok": true
  },
  "SWIGGY.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:28:36+00:00",
+  "generated_at": "2026-12-04T21:31:21+00:00",
   "ok": true
  },
  "SYNGENE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:27:34+00:00",
+  "generated_at": "2026-12-04T23:33:07+00:00",
   "ok": true
  },
  "SYRMA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:33:08+00:00",
+  "generated_at": "2026-12-04T21:41:03+00:00",
   "ok": true
  },
  "TANLA.NS": {
@@ -3227,185 +3231,185 @@
   "ok": true
  },
  "TARIL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:52:23+00:00",
+  "generated_at": "2026-12-04T22:20:46+00:00",
   "ok": true
  },
  "TATACAP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:19:25+00:00",
+  "generated_at": "2026-12-04T23:16:01+00:00",
   "ok": true
  },
  "TATACHEM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:50:22+00:00",
+  "generated_at": "2026-12-04T22:17:16+00:00",
   "ok": true
  },
  "TATACOMM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:21:43+00:00",
+  "generated_at": "2026-12-04T23:20:43+00:00",
   "ok": true
  },
  "TATACONSUM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:25:33+00:00",
+  "generated_at": "2026-12-04T21:25:04+00:00",
   "ok": true
  },
  "TATAELXSI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:55:47+00:00",
+  "generated_at": "2026-12-04T22:26:14+00:00",
   "ok": true
  },
  "TATAINVEST.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:16:49+00:00",
+  "generated_at": "2026-12-04T23:10:59+00:00",
   "ok": true
  },
  "TATAPOWER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:44:49+00:00",
+  "generated_at": "2026-12-04T22:06:22+00:00",
   "ok": true
  },
  "TATASTEEL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:25:42+00:00",
+  "generated_at": "2026-12-04T21:25:25+00:00",
   "ok": true
  },
  "TATATECH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:58:13+00:00",
+  "generated_at": "2026-12-04T22:31:22+00:00",
   "ok": true
  },
  "TBZ.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:14:14+00:00",
+  "generated_at": "2026-12-04T23:05:25+00:00",
   "ok": true
  },
  "TCS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:25:52+00:00",
+  "generated_at": "2026-12-04T21:25:47+00:00",
   "ok": true
  },
  "TDPOWERSYS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:35:56+00:00",
+  "generated_at": "2026-12-04T21:46:48+00:00",
   "ok": true
  },
  "TECHM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:26:01+00:00",
+  "generated_at": "2026-12-04T21:26:08+00:00",
   "ok": true
  },
  "TEGA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:07:36+00:00",
+  "generated_at": "2026-12-04T22:51:33+00:00",
   "ok": true
  },
  "TEJASNET.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:49:26+00:00",
+  "generated_at": "2026-12-04T22:15:53+00:00",
   "ok": true
  },
  "TENNIND.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:04:07+00:00",
+  "generated_at": "2026-12-04T22:44:10+00:00",
   "ok": true
  },
  "TFCILTD.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:39:53+00:00",
+  "generated_at": "2026-12-04T21:55:36+00:00",
   "ok": true
  },
  "THANGAMAYL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:22:48+00:00",
+  "generated_at": "2026-12-04T23:23:06+00:00",
   "ok": true
  },
  "THERMAX.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:19:16+00:00",
+  "generated_at": "2026-12-04T23:15:41+00:00",
   "ok": true
  },
  "TI.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:26:20+00:00",
+  "generated_at": "2026-12-04T23:30:28+00:00",
   "ok": true
  },
  "TIINDIA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:59:42+00:00",
+  "generated_at": "2026-12-04T22:34:28+00:00",
   "ok": true
  },
  "TIMETECHNO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:31:26+00:00",
+  "generated_at": "2026-12-04T23:41:44+00:00",
   "ok": true
  },
  "TITAGARH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:31:44+00:00",
+  "generated_at": "2026-12-04T23:42:25+00:00",
   "ok": true
  },
  "TITAN.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:26:11+00:00",
+  "generated_at": "2026-12-04T21:26:28+00:00",
   "ok": true
  },
  "TMCV.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:32:14+00:00",
+  "generated_at": "2026-12-04T21:39:04+00:00",
   "ok": true
  },
  "TMPV.NS": {
@@ -3413,181 +3417,183 @@
   "commit": "251a083",
   "error": null,
   "generated_at": "2026-12-03T15:26:20+00:00",
+  "last_attempt": "2026-12-04T21:26:48+00:00",
+  "last_error": "error: filings are for different companies: TATAMOTORS, TMPV",
   "ok": true
  },
  "TORNTPHARM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:43:06+00:00",
+  "generated_at": "2026-12-04T22:02:39+00:00",
   "ok": true
  },
  "TRANSRAILL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:23:07+00:00",
+  "generated_at": "2026-12-04T23:23:46+00:00",
   "ok": true
  },
  "TRENT.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:26:29+00:00",
+  "generated_at": "2026-12-04T21:27:03+00:00",
   "ok": true
  },
  "TTML.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:28:29+00:00",
+  "generated_at": "2026-12-04T23:35:03+00:00",
   "ok": true
  },
  "TVSMOTOR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:31:30+00:00",
+  "generated_at": "2026-12-04T21:37:29+00:00",
   "ok": true
  },
  "UJJIVANSFB.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:02:17+00:00",
+  "generated_at": "2026-12-04T22:40:12+00:00",
   "ok": true
  },
  "ULTRACEMCO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:26:38+00:00",
+  "generated_at": "2026-12-04T21:27:24+00:00",
   "ok": true
  },
  "UNIONBANK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:37:55+00:00",
+  "generated_at": "2026-12-04T21:51:12+00:00",
   "ok": true
  },
  "UNITDSPR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:58:03+00:00",
+  "generated_at": "2026-12-04T22:31:03+00:00",
   "ok": true
  },
  "UNOMINDA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:10:17+00:00",
+  "generated_at": "2026-12-04T22:57:18+00:00",
   "ok": true
  },
  "UPL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:54:59+00:00",
+  "generated_at": "2026-12-04T22:24:32+00:00",
   "ok": true
  },
  "URBANCO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:42:57+00:00",
+  "generated_at": "2026-12-04T22:02:22+00:00",
   "ok": true
  },
  "VAML.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:31:48+00:00",
+  "generated_at": "2026-12-04T21:38:10+00:00",
   "ok": true
  },
  "VARROC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:33:33+00:00",
+  "generated_at": "2026-12-04T23:46:20+00:00",
   "ok": true
  },
  "VBL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:36:05+00:00",
+  "generated_at": "2026-12-04T21:47:08+00:00",
   "ok": true
  },
  "VEDL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:33:36+00:00",
+  "generated_at": "2026-12-04T21:42:04+00:00",
   "ok": true
  },
  "VEDPOWER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:05:27+00:00",
+  "generated_at": "2026-12-04T22:47:03+00:00",
   "ok": true
  },
  "VIKRAMSOLR.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:22:58+00:00",
+  "generated_at": "2026-12-04T23:23:29+00:00",
   "ok": true
  },
  "VISL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:04:43+00:00",
+  "generated_at": "2026-12-04T22:45:28+00:00",
   "ok": true
  },
  "VIYASH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:56:05+00:00",
+  "generated_at": "2026-12-04T22:26:53+00:00",
   "ok": true
  },
  "VMM.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:52:04+00:00",
+  "generated_at": "2026-12-04T22:20:07+00:00",
   "ok": true
  },
  "VOGL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:48:11+00:00",
+  "generated_at": "2026-12-04T22:13:57+00:00",
   "ok": true
  },
  "VOLTAS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:03:12+00:00",
+  "generated_at": "2026-12-04T22:42:11+00:00",
   "ok": true
  },
  "WAAREEENER.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:45:08+00:00",
+  "generated_at": "2026-12-04T22:07:02+00:00",
   "ok": true
  },
  "WABAG.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:57:19+00:00",
+  "generated_at": "2026-12-04T22:29:33+00:00",
   "ok": true
  },
  "WAKEFIT.NS": {
@@ -3598,106 +3604,106 @@
   "ok": true
  },
  "WEL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:32:38+00:00",
+  "generated_at": "2026-12-04T23:44:22+00:00",
   "ok": true
  },
  "WELCORP.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:28:54+00:00",
+  "generated_at": "2026-12-04T21:32:00+00:00",
   "ok": true
  },
  "WELSPUNLIV.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:46:30+00:00",
+  "generated_at": "2026-12-04T22:10:19+00:00",
   "ok": true
  },
  "WHEELS.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:10:26+00:00",
+  "generated_at": "2026-12-04T22:57:38+00:00",
   "ok": true
  },
  "WHIRLPOOL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:57:00+00:00",
+  "generated_at": "2026-12-04T22:28:54+00:00",
   "ok": true
  },
  "WIPRO.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:33:17+00:00",
+  "generated_at": "2026-12-04T21:41:23+00:00",
   "ok": true
  },
  "WOCKPHARMA.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:40:13+00:00",
+  "generated_at": "2026-12-04T21:56:17+00:00",
   "ok": true
  },
  "YATHARTH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:24:11+00:00",
+  "generated_at": "2026-12-04T23:26:06+00:00",
   "ok": true
  },
  "YESBANK.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:40:58+00:00",
+  "generated_at": "2026-12-04T21:57:57+00:00",
   "ok": true
  },
  "ZAGGLE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:30:36+00:00",
+  "generated_at": "2026-12-04T23:39:51+00:00",
   "ok": true
  },
  "ZEEL.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:37:46+00:00",
+  "generated_at": "2026-12-04T21:50:51+00:00",
   "ok": true
  },
  "ZENSARTECH.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:03:03+00:00",
+  "generated_at": "2026-12-04T22:41:51+00:00",
   "ok": true
  },
  "ZENTEC.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T16:12:27+00:00",
+  "generated_at": "2026-12-04T23:01:53+00:00",
   "ok": true
  },
  "ZYDUSLIFE.NS": {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "commit": "251a083",
   "error": null,
-  "generated_at": "2026-12-03T15:41:16+00:00",
+  "generated_at": "2026-12-04T21:58:39+00:00",
   "ok": true
  },
  "_meta": {
   "drift_breaking": [],
-  "drift_checked_at": "2026-12-03T15:18:30+00:00",
+  "drift_checked_at": "2026-12-04T21:10:41+00:00",
   "drift_status": "warning"
  }
 }

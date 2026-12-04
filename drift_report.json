@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:18:30+00:00",
+ "generated_at": "2026-12-04T21:10:41+00:00",
  "status": "warning",
  "checks": [
   {
@@ -7,7 +7,7 @@
    "check": "range",
    "field": "marketCap",
    "severity": "warning",
-   "detail": "195 of 2248 values outside 1000000000.0..1000000000000000.0 (e.g. 927129700)"
+   "detail": "197 of 2248 values outside 1000000000.0..1000000000000000.0 (e.g. 834416730)"
   },
   {
    "source": "marketlens",
@@ -42,7 +42,7 @@
    "check": "gaps_per_report",
    "field": null,
    "severity": "info",
-   "detail": "median 2 gaps per report, 35% of 486 reports have more than 5; yesterday median 2, 31% thin"
+   "detail": "median 2 gaps per report, 33% of 486 reports have more than 5; yesterday median 2, 35% thin"
   }
  ],
  "disabled_fields": [
@@ -53,10 +53,10 @@
  "gaps": {
   "reports": 486,
   "median": 2.0,
-  "p90": 17.0,
+  "p90": 16.0,
   "max": 48,
   "over": 5,
-  "share_over": 0.3457,
+  "share_over": 0.3251,
   "worst": [
    [
     "KWIL.NS",
@@ -67,16 +67,16 @@
     44
    ],
    [
-    "LIQUID1.NS",
-    43
-   ],
-   [
     "VAML.NS",
     41
    ],
    [
     "VEDPOWER.NS",
     40
+   ],
+   [
+    "MEESHO.NS",
+    38
    ]
   ],
   "top_metrics": [
@@ -97,20 +97,20 @@
     117
    ],
    [
+    "net_income_source_check",
+    105
+   ],
+   [
     "implied_growth_r14_n5",
     104
    ],
    [
     "net_income_yoy",
-    97
-   ],
-   [
-    "net_income_source_check",
     93
    ],
    [
-    "revenue",
-    89
+    "benchmark_return_3y",
+    77
    ]
   ]
  }
