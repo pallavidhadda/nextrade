@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:10:41+00:00",
+ "generated_at": "2026-12-08T02:31:27+00:00",
  "status": "warning",
  "checks": [
   {
@@ -7,28 +7,28 @@
    "check": "range",
    "field": "marketCap",
    "severity": "warning",
-   "detail": "197 of 2248 values outside 1000000000.0..1000000000000000.0 (e.g. 834416730)"
+   "detail": "200 of 2250 values outside 1000000000.0..1000000000000000.0 (e.g. 871362500)"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "beta",
    "severity": "info",
-   "detail": "the single value 1 in 2248 of 2248 rows; not scored today"
+   "detail": "the single value 1 in 2250 of 2250 rows; not scored today"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "returnOnEquity",
    "severity": "info",
-   "detail": "0 or null in 2248 of 2248 rows; not scored today"
+   "detail": "0 or null in 2250 of 2250 rows; not scored today"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "revenueGrowth",
    "severity": "info",
-   "detail": "0 or null in 2248 of 2248 rows; not scored today"
+   "detail": "0 or null in 2250 of 2250 rows; not scored today"
   },
   {
    "source": "marketlens",
@@ -42,7 +42,7 @@
    "check": "gaps_per_report",
    "field": null,
    "severity": "info",
-   "detail": "median 2 gaps per report, 33% of 486 reports have more than 5; yesterday median 2, 35% thin"
+   "detail": "median 2 gaps per report, 32% of 486 reports have more than 5; yesterday median 2, 33% thin"
   }
  ],
  "disabled_fields": [
@@ -56,7 +56,7 @@
   "p90": 16.0,
   "max": 48,
   "over": 5,
-  "share_over": 0.3251,
+  "share_over": 0.3169,
   "worst": [
    [
     "KWIL.NS",
@@ -64,19 +64,19 @@
    ],
    [
     "VISL.NS",
-    44
-   ],
-   [
-    "VAML.NS",
-    41
-   ],
-   [
-    "VEDPOWER.NS",
     40
    ],
    [
+    "LIQUID1.NS",
+    37
+   ],
+   [
+    "VAML.NS",
+    37
+   ],
+   [
     "MEESHO.NS",
-    38
+    35
    ]
   ],
   "top_metrics": [
@@ -97,12 +97,12 @@
     117
    ],
    [
-    "net_income_source_check",
-    105
+    "implied_growth_r14_n5",
+    106
    ],
    [
-    "implied_growth_r14_n5",
-    104
+    "net_income_source_check",
+    105
    ],
    [
     "net_income_yoy",
