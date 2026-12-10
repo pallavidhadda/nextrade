@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:48:03+00:00",
+ "generated_at": "2026-12-10T03:32:58+00:00",
  "status": "warning",
  "checks": [
   {
@@ -7,28 +7,28 @@
    "check": "range",
    "field": "marketCap",
    "severity": "warning",
-   "detail": "200 of 2250 values outside 1000000000.0..1000000000000000.0 (e.g. 872408135)"
+   "detail": "197 of 2244 values outside 1000000000.0..1000000000000000.0 (e.g. 872408135)"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "beta",
    "severity": "info",
-   "detail": "the single value 1 in 2250 of 2250 rows; not scored today"
+   "detail": "the single value 1 in 2244 of 2244 rows; not scored today"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "returnOnEquity",
    "severity": "info",
-   "detail": "0 or null in 2250 of 2250 rows; not scored today"
+   "detail": "0 or null in 2244 of 2244 rows; not scored today"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "revenueGrowth",
    "severity": "info",
-   "detail": "0 or null in 2250 of 2250 rows; not scored today"
+   "detail": "0 or null in 2244 of 2244 rows; not scored today"
   },
   {
    "source": "marketlens",
@@ -42,7 +42,7 @@
    "check": "gaps_per_report",
    "field": null,
    "severity": "info",
-   "detail": "median 2 gaps per report, 32% of 486 reports have more than 5; yesterday median 2, 32% thin"
+   "detail": "median 2 gaps per report, 31% of 486 reports have more than 5; yesterday median 2, 32% thin"
   }
  ],
  "disabled_fields": [
@@ -56,27 +56,27 @@
   "p90": 16.0,
   "max": 48,
   "over": 5,
-  "share_over": 0.3169,
+  "share_over": 0.3148,
   "worst": [
    [
     "KWIL.NS",
     48
    ],
    [
-    "LIQUID1.NS",
-    43
-   ],
-   [
     "VISL.NS",
     40
+   ],
+   [
+    "LIQUID1.NS",
+    37
    ],
    [
     "VAML.NS",
     37
    ],
    [
-    "MEESHO.NS",
-    35
+    "VEDPOWER.NS",
+    34
    ]
   ],
   "top_metrics": [
@@ -98,7 +98,7 @@
    ],
    [
     "implied_growth_r14_n5",
-    107
+    110
    ],
    [
     "net_income_source_check",
@@ -109,8 +109,8 @@
     93
    ],
    [
-    "fy_net_income_cagr_3y",
-    78
+    "benchmark_return_3y",
+    77
    ]
   ]
  }
