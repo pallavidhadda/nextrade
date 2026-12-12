@@ -1,34 +1,34 @@
 {
- "generated_at": "2026-12-11T06:08:39+00:00",
- "status": "warning",
+ "generated_at": "2026-12-12T06:06:21+00:00",
+ "status": "breaking",
  "checks": [
   {
    "source": "marketlens",
    "check": "range",
    "field": "marketCap",
    "severity": "warning",
-   "detail": "199 of 2241 values outside 1000000000.0..1000000000000000.0 (e.g. 871362500)"
+   "detail": "197 of 2242 values outside 1000000000.0..1000000000000000.0 (e.g. 871362500)"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "beta",
    "severity": "info",
-   "detail": "the single value 1 in 2241 of 2241 rows; not scored today"
+   "detail": "the single value 1 in 2242 of 2242 rows; not scored today"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "returnOnEquity",
    "severity": "info",
-   "detail": "0 or null in 2241 of 2241 rows; not scored today"
+   "detail": "0 or null in 2242 of 2242 rows; not scored today"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "revenueGrowth",
    "severity": "info",
-   "detail": "0 or null in 2241 of 2241 rows; not scored today"
+   "detail": "0 or null in 2242 of 2242 rows; not scored today"
   },
   {
    "source": "marketlens",
@@ -41,8 +41,8 @@
    "source": "reports",
    "check": "gaps_per_report",
    "field": null,
-   "severity": "info",
-   "detail": "median 2 gaps per report, 31% of 486 reports have more than 5; yesterday median 2, 31% thin"
+   "severity": "breaking",
+   "detail": "median 5 gaps per report, 48% of 486 reports have more than 5; yesterday median 2, 31% thin"
   }
  ],
  "disabled_fields": [
@@ -52,15 +52,23 @@
  ],
  "gaps": {
   "reports": 486,
-  "median": 2.0,
-  "p90": 16.0,
-  "max": 48,
+  "median": 5.0,
+  "p90": 19.0,
+  "max": 50,
   "over": 5,
-  "share_over": 0.3148,
+  "share_over": 0.4753,
   "worst": [
+   [
+    "VAML.NS",
+    50
+   ],
    [
     "KWIL.NS",
     48
+   ],
+   [
+    "LICI.NS",
+    44
    ],
    [
     "VISL.NS",
@@ -69,19 +77,31 @@
    [
     "LIQUID1.NS",
     37
-   ],
-   [
-    "VAML.NS",
-    37
-   ],
-   [
-    "VEDPOWER.NS",
-    34
    ]
   ],
   "top_metrics": [
    [
+    "net_income",
+    281
+   ],
+   [
+    "interest_expense",
+    270
+   ],
+   [
+    "net_income_yoy",
+    218
+   ],
+   [
+    "price_pe_eps_check",
+    128
+   ],
+   [
     "benchmark_return_5y",
+    117
+   ],
+   [
+    "implied_growth_r14_n5",
     117
    ],
    [
@@ -91,26 +111,6 @@
    [
     "relative_return_5y",
     117
-   ],
-   [
-    "return_5y",
-    117
-   ],
-   [
-    "implied_growth_r14_n5",
-    107
-   ],
-   [
-    "net_income_source_check",
-    105
-   ],
-   [
-    "net_income_yoy",
-    93
-   ],
-   [
-    "benchmark_return_3y",
-    77
    ]
   ]
  }
