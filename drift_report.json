@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T06:08:38+00:00",
+ "generated_at": "2026-12-16T21:23:41+00:00",
  "status": "warning",
  "checks": [
   {
@@ -7,7 +7,7 @@
    "check": "range",
    "field": "marketCap",
    "severity": "warning",
-   "detail": "201 of 2253 values outside 1000000000.0..1000000000000000.0 (e.g. 855747684)"
+   "detail": "203 of 2253 values outside 1000000000.0..1000000000000000.0 (e.g. 855747684)"
   },
   {
    "source": "marketlens",
@@ -56,19 +56,19 @@
   "p90": 15.0,
   "max": 48,
   "over": 5,
-  "share_over": 0.2984,
+  "share_over": 0.3004,
   "worst": [
    [
     "KWIL.NS",
     48
    ],
    [
-    "VISL.NS",
-    40
+    "LIQUID1.NS",
+    43
    ],
    [
-    "LIQUID1.NS",
-    37
+    "VISL.NS",
+    40
    ],
    [
     "VAML.NS",
@@ -102,7 +102,7 @@
    ],
    [
     "implied_growth_r14_n5",
-    100
+    97
    ],
    [
     "net_income_yoy",
@@ -110,7 +110,7 @@
    ],
    [
     "fy_net_income_cagr_3y",
-    75
+    78
    ]
   ]
  }
