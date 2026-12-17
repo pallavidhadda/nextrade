@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:23:41+00:00",
+ "generated_at": "2026-12-17T18:05:11+00:00",
  "status": "warning",
  "checks": [
   {
@@ -7,28 +7,28 @@
    "check": "range",
    "field": "marketCap",
    "severity": "warning",
-   "detail": "203 of 2253 values outside 1000000000.0..1000000000000000.0 (e.g. 855747684)"
+   "detail": "200 of 2252 values outside 1000000000.0..1000000000000000.0 (e.g. 892135782)"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "beta",
    "severity": "info",
-   "detail": "the single value 1 in 2253 of 2253 rows; not scored today"
+   "detail": "the single value 1 in 2252 of 2252 rows; not scored today"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "returnOnEquity",
    "severity": "info",
-   "detail": "0 or null in 2253 of 2253 rows; not scored today"
+   "detail": "0 or null in 2252 of 2252 rows; not scored today"
   },
   {
    "source": "marketlens",
    "check": "placeholder",
    "field": "revenueGrowth",
    "severity": "info",
-   "detail": "0 or null in 2253 of 2253 rows; not scored today"
+   "detail": "0 or null in 2252 of 2252 rows; not scored today"
   },
   {
    "source": "marketlens",
@@ -42,7 +42,7 @@
    "check": "gaps_per_report",
    "field": null,
    "severity": "info",
-   "detail": "median 2 gaps per report, 30% of 486 reports have more than 5; yesterday median 2, 30% thin"
+   "detail": "median 2 gaps per report, 31% of 486 reports have more than 5; yesterday median 2, 30% thin"
   }
  ],
  "disabled_fields": [
@@ -56,7 +56,7 @@
   "p90": 15.0,
   "max": 48,
   "over": 5,
-  "share_over": 0.3004,
+  "share_over": 0.3066,
   "worst": [
    [
     "KWIL.NS",
@@ -102,7 +102,7 @@
    ],
    [
     "implied_growth_r14_n5",
-    97
+    96
    ],
    [
     "net_income_yoy",
