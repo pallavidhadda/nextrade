@@ -41,12 +41,12 @@ ICICIBANK.NS,2026-11-16,21,Buy,High,70.7639,1583.5999755859375,af5d1c3c5e,2026-1
 INFY.NS,2026-11-16,21,Hold,High,47.4653,1141.5,af5d1c3c5e,2026-11-16 21:10:08,2026-11-17,2026-12-17,-0.03079650338772122,0.010747441848191652,-0.04154394523591287,inconsistent,"Hold: stock -3.1% versus Nifty 50 +1.1% over 21 sessions (excess -4.2%); not consistent with a neutral (within 3% of the index) rating. One window, not evidence the rule works.",2026-12-18
 RELIANCE.NS,2026-11-16,21,Hold,High,39.5272,1339.699951171875,af5d1c3c5e,2026-11-16 21:09:55,2026-11-17,2026-12-17,-0.08997805413313831,0.010747441848191652,-0.10072549598132996,inconsistent,"Hold: stock -9.0% versus Nifty 50 +1.1% over 21 sessions (excess -10.1%); not consistent with a neutral (within 3% of the index) rating. One window, not evidence the rule works.",2026-12-18
 TCS.NS,2026-11-16,21,Hold,High,52.8584,2407.5,af5d1c3c5e,2026-11-16 21:09:59,2026-11-17,2026-12-17,0.03673227738577811,0.010747441848191652,0.02598483553758646,consistent,"Hold: stock +3.7% versus Nifty 50 +1.1% over 21 sessions (excess +2.6%); consistent with a neutral (within 3% of the index) rating. One window, not evidence the rule works.",2026-12-18
-AXISBANK.NS,2026-11-17,21,Overweight,High,62.4495,1342.4000244140625,af5d1c3c5e,2026-11-17 19:59:05,,,,,,,,
-BHARTIARTL.NS,2026-11-17,21,Overweight,High,55.0619,2153.5,af5d1c3c5e,2026-11-17 19:58:55,,,,,,,,
-ITC.NS,2026-11-17,21,Hold,High,51.9327,295.1000061035156,af5d1c3c5e,2026-11-17 19:58:48,,,,,,,,
-KOTAKBANK.NS,2026-11-17,21,Buy,High,59.596,494.20001220703125,af5d1c3c5e,2026-11-17 19:58:58,,,,,,,,
-LT.NS,2026-11-17,21,Hold,Medium,37.9177,4140.0,af5d1c3c5e,2026-11-17 19:59:02,,,,,,,,
-SBIN.NS,2026-11-17,21,Buy,High,61.5341,1090.5,af5d1c3c5e,2026-11-17 19:58:51,,,,,,,,
+AXISBANK.NS,2026-11-17,21,Overweight,High,62.4495,1342.4000244140625,af5d1c3c5e,2026-11-17 19:59:05,2026-11-18,2026-12-18,0.033382370892693025,0.019843133429487958,0.013539237463205067,consistent,"Overweight: stock +3.3% versus Nifty 50 +2.0% over 21 sessions (excess +1.4%); consistent with a bullish rating. One window, not evidence the rule works.",2026-12-21
+BHARTIARTL.NS,2026-11-17,21,Overweight,High,55.0619,2153.5,af5d1c3c5e,2026-11-17 19:58:55,2026-11-18,2026-12-18,-0.06078798104406069,0.019843133429487958,-0.08063111447354865,inconsistent,"Overweight: stock -6.1% versus Nifty 50 +2.0% over 21 sessions (excess -8.1%); not consistent with a bullish rating. One window, not evidence the rule works.",2026-12-21
+ITC.NS,2026-11-17,21,Hold,High,51.9327,295.1000061035156,af5d1c3c5e,2026-11-17 19:58:48,2026-11-18,2026-12-18,0.02832094984365141,0.019843133429487958,0.008477816414163453,consistent,"Hold: stock +2.8% versus Nifty 50 +2.0% over 21 sessions (excess +0.8%); consistent with a neutral (within 3% of the index) rating. One window, not evidence the rule works.",2026-12-21
+KOTAKBANK.NS,2026-11-17,21,Buy,High,59.596,494.20001220703125,af5d1c3c5e,2026-11-17 19:58:58,2026-11-18,2026-12-18,0.052541111774752736,0.019843133429487958,0.03269797834526478,consistent,"Buy: stock +5.3% versus Nifty 50 +2.0% over 21 sessions (excess +3.3%); consistent with a bullish rating. One window, not evidence the rule works.",2026-12-21
+LT.NS,2026-11-17,21,Hold,Medium,37.9177,4140.0,af5d1c3c5e,2026-11-17 19:59:02,2026-11-18,2026-12-18,0.03986530528672749,0.019843133429487958,0.020022171857239535,consistent,"Hold: stock +4.0% versus Nifty 50 +2.0% over 21 sessions (excess +2.0%); consistent with a neutral (within 3% of the index) rating. One window, not evidence the rule works.",2026-12-21
+SBIN.NS,2026-11-17,21,Buy,High,61.5341,1090.5,af5d1c3c5e,2026-11-17 19:58:51,2026-11-18,2026-12-18,-0.02026431718061672,0.019843133429487958,-0.04010745061010468,inconsistent,"Buy: stock -2.0% versus Nifty 50 +2.0% over 21 sessions (excess -4.0%); not consistent with a bullish rating. One window, not evidence the rule works.",2026-12-21
 ASIANPAINT.NS,2026-11-18,21,Hold,Medium,32.9514,2625.0,af5d1c3c5e,2026-11-18 19:29:54,,,,,,,,
 BAJFINANCE.NS,2026-11-18,21,Overweight,Medium,63.0342,1121.0999755859375,af5d1c3c5e,2026-11-18 19:30:11,,,,,,,,
 MARUTI.NS,2026-11-18,21,Hold,High,51.25,12625.0,af5d1c3c5e,2026-11-18 19:29:58,,,,,,,,
@@ -167,3 +167,9 @@ MARUTI.NS,2026-12-18,21,Hold,High,53.2418,13576.0,af5d1c3c5e,2026-12-18 16:54:10
 NESTLEIND.NS,2026-12-18,21,Overweight,Medium,47.0371,1318.0999755859375,af5d1c3c5e,2026-12-18 16:55:09,,,,,,,,
 SUNPHARMA.NS,2026-12-18,21,Overweight,Medium,45.202,2170.800048828125,af5d1c3c5e,2026-12-18 16:54:25,,,,,,,,
 TITAN.NS,2026-12-18,21,Overweight,Medium,45.7923,4662.60009765625,af5d1c3c5e,2026-12-18 16:54:39,,,,,,,,
+HDFCBANK.NS,2026-12-21,21,Overweight,Medium,58.3916,876.4500122070312,af5d1c3c5e,2026-12-21 20:24:27,,,,,,,,
+HINDUNILVR.NS,2026-12-21,21,Hold,High,39.7822,2177.60009765625,af5d1c3c5e,2026-12-21 20:25:08,,,,,,,,
+ICICIBANK.NS,2026-12-21,21,Buy,High,70.4351,1636.300048828125,af5d1c3c5e,2026-12-21 20:24:55,,,,,,,,
+INFY.NS,2026-12-21,21,Overweight,Medium,69.4444,1098.9000244140625,af5d1c3c5e,2026-12-21 20:24:40,,,,,,,,
+RELIANCE.NS,2026-12-21,21,Hold,High,38.3712,1246.0,af5d1c3c5e,2026-12-21 20:23:59,,,,,,,,
+TCS.NS,2026-12-21,21,Hold,High,54.2929,2540.0,af5d1c3c5e,2026-12-21 20:24:12,,,,,,,,
