@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:09:53+00:00",
+ "generated_at": "2026-12-25T18:59:55+00:00",
  "status": "warning",
  "checks": [
   {
@@ -42,7 +42,7 @@
    "check": "gaps_per_report",
    "field": null,
    "severity": "info",
-   "detail": "median 2 gaps per report, 30% of 486 reports have more than 5; yesterday median 2, 30% thin"
+   "detail": "median 2 gaps per report, 33% of 486 reports have more than 5; yesterday median 2, 30% thin"
   }
  ],
  "disabled_fields": [
@@ -53,10 +53,10 @@
  "gaps": {
   "reports": 486,
   "median": 2.0,
-  "p90": 15.0,
+  "p90": 16.0,
   "max": 48,
   "over": 5,
-  "share_over": 0.3004,
+  "share_over": 0.3251,
   "worst": [
    [
     "KWIL.NS",
@@ -71,12 +71,12 @@
     40
    ],
    [
-    "VAML.NS",
-    37
+    "ICICIGI.NS",
+    39
    ],
    [
-    "VEDPOWER.NS",
-    34
+    "VAML.NS",
+    37
    ]
   ],
   "top_metrics": [
@@ -102,7 +102,7 @@
    ],
    [
     "implied_growth_r14_n5",
-    96
+    97
    ],
    [
     "net_income_yoy",
