@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:56:06+00:00",
+ "generated_at": "2026-12-29T20:22:31+00:00",
  "status": "warning",
  "checks": [
   {
@@ -7,7 +7,7 @@
    "check": "range",
    "field": "marketCap",
    "severity": "warning",
-   "detail": "216 of 2262 values outside 1000000000.0..1000000000000000.0 (e.g. 906217000)"
+   "detail": "220 of 2262 values outside 1000000000.0..1000000000000000.0 (e.g. 906217000)"
   },
   {
    "source": "marketlens",
@@ -42,7 +42,7 @@
    "check": "gaps_per_report",
    "field": null,
    "severity": "info",
-   "detail": "median 2 gaps per report, 30% of 486 reports have more than 5; yesterday median 2, 33% thin"
+   "detail": "median 2 gaps per report, 30% of 486 reports have more than 5; yesterday median 2, 30% thin"
   }
  ],
  "disabled_fields": [
@@ -102,7 +102,7 @@
    ],
    [
     "implied_growth_r14_n5",
-    97
+    96
    ],
    [
     "net_income_yoy",
