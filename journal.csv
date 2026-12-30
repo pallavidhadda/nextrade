@@ -83,12 +83,12 @@ HCLTECH.NS,2026-11-25,21,Hold,Medium,48.0407,1364.300048828125,af5d1c3c5e,2026-1
 JSWSTEEL.NS,2026-11-25,21,Buy,High,54.0832,1311.9000244140625,af5d1c3c5e,2026-11-25 20:35:10,2026-11-26,2026-12-28,0.00529549072452995,-0.019078970402171214,0.024374461126701163,consistent,"Buy: stock +0.5% versus Nifty 50 -1.9% over 21 sessions (excess +2.4%); consistent with a bullish rating. One window, not evidence the rule works.",2026-12-29
 M&M.NS,2026-11-25,21,Hold,High,43.4155,3487.39990234375,af5d1c3c5e,2026-11-25 20:34:55,2026-11-26,2026-12-28,-0.010179211469534044,-0.019078970402171214,0.00889975893263717,consistent,"Hold: stock -1.0% versus Nifty 50 -1.9% over 21 sessions (excess +0.9%); consistent with a neutral (within 3% of the index) rating. One window, not evidence the rule works.",2026-12-29
 TECHM.NS,2026-11-25,21,Hold,Medium,36.243,1777.5,af5d1c3c5e,2026-11-25 20:35:05,2026-11-26,2026-12-28,-0.024963567141174647,-0.019078970402171214,-0.005884596739003434,consistent,"Hold: stock -2.5% versus Nifty 50 -1.9% over 21 sessions (excess -0.6%); consistent with a neutral (within 3% of the index) rating. One window, not evidence the rule works.",2026-12-29
-HDFCBANK.NS,2026-11-26,21,Hold,High,54.8927,846.2000122070312,af5d1c3c5e,2026-11-26 20:22:38,,,,,,,,
-HINDUNILVR.NS,2026-11-26,21,Hold,High,39.1952,2141.800048828125,af5d1c3c5e,2026-11-26 20:22:49,,,,,,,,
-ICICIBANK.NS,2026-11-26,21,Buy,High,71.6667,1640.0,af5d1c3c5e,2026-11-26 20:22:46,,,,,,,,
-INFY.NS,2026-11-26,21,Hold,High,47.882,1130.0,af5d1c3c5e,2026-11-26 20:22:42,,,,,,,,
-RELIANCE.NS,2026-11-26,21,Hold,High,40.1869,1373.9000244140625,af5d1c3c5e,2026-11-26 20:22:30,,,,,,,,
-TCS.NS,2026-11-26,21,Hold,High,50.6362,2517.300048828125,af5d1c3c5e,2026-11-26 20:22:34,,,,,,,,
+HDFCBANK.NS,2026-11-26,21,Hold,High,54.8927,846.2000122070312,af5d1c3c5e,2026-11-26 20:22:38,2026-11-27,2026-12-29,-0.007582385535141456,-0.012978756736958919,0.0053963712018174625,consistent,"Hold: stock -0.8% versus Nifty 50 -1.3% over 21 sessions (excess +0.5%); consistent with a neutral (within 3% of the index) rating. One window, not evidence the rule works.",2026-12-30
+HINDUNILVR.NS,2026-11-26,21,Hold,High,39.1952,2141.800048828125,af5d1c3c5e,2026-11-26 20:22:49,2026-11-27,2026-12-29,0.01539774154925988,-0.012978756736958919,0.0283764982862188,consistent,"Hold: stock +1.5% versus Nifty 50 -1.3% over 21 sessions (excess +2.8%); consistent with a neutral (within 3% of the index) rating. One window, not evidence the rule works.",2026-12-30
+ICICIBANK.NS,2026-11-26,21,Buy,High,71.6667,1640.0,af5d1c3c5e,2026-11-26 20:22:46,2026-11-27,2026-12-29,0.03056354363354763,-0.012978756736958919,0.04354230037050655,consistent,"Buy: stock +3.1% versus Nifty 50 -1.3% over 21 sessions (excess +4.4%); consistent with a bullish rating. One window, not evidence the rule works.",2026-12-30
+INFY.NS,2026-11-26,21,Hold,High,47.882,1130.0,af5d1c3c5e,2026-11-26 20:22:42,2026-11-27,2026-12-29,-0.05454707388577573,-0.012978756736958919,-0.041568317148816813,inconsistent,"Hold: stock -5.5% versus Nifty 50 -1.3% over 21 sessions (excess -4.2%); not consistent with a neutral (within 3% of the index) rating. One window, not evidence the rule works.",2026-12-30
+RELIANCE.NS,2026-11-26,21,Hold,High,40.1869,1373.9000244140625,af5d1c3c5e,2026-11-26 20:22:30,2026-11-27,2026-12-29,-0.1168812226525987,-0.012978756736958919,-0.10390246591563979,inconsistent,"Hold: stock -11.7% versus Nifty 50 -1.3% over 21 sessions (excess -10.4%); not consistent with a neutral (within 3% of the index) rating. One window, not evidence the rule works.",2026-12-30
+TCS.NS,2026-11-26,21,Hold,High,50.6362,2517.300048828125,af5d1c3c5e,2026-11-26 20:22:34,2026-11-27,2026-12-29,-0.039572419369533485,-0.012978756736958919,-0.026593662632574566,consistent,"Hold: stock -4.0% versus Nifty 50 -1.3% over 21 sessions (excess -2.7%); consistent with a neutral (within 3% of the index) rating. One window, not evidence the rule works.",2026-12-30
 AXISBANK.NS,2026-11-27,21,Overweight,High,62.3106,1408.0,af5d1c3c5e,2026-11-27 20:09:31,,,,,,,,
 BHARTIARTL.NS,2026-11-27,21,Overweight,High,56.2424,2102.5,af5d1c3c5e,2026-11-27 20:09:18,,,,,,,,
 ITC.NS,2026-11-27,21,Hold,High,51.5855,307.0,af5d1c3c5e,2026-11-27 20:09:08,,,,,,,,
@@ -209,3 +209,9 @@ POWERGRID.NS,2026-12-29,21,Hold,High,28.9236,269.70001220703125,af5d1c3c5e,2026-
 TATASTEEL.NS,2026-12-29,21,Hold,Medium,33.7911,158.55999755859375,af5d1c3c5e,2026-12-29 19:01:30,,,,,,,,
 ULTRACEMCO.NS,2026-12-29,21,Hold,Medium,36.3952,11823.0,af5d1c3c5e,2026-12-29 19:00:20,,,,,,,,
 WIPRO.NS,2026-12-29,21,Hold,High,49.1572,183.24000549316406,af5d1c3c5e,2026-12-29 19:00:34,,,,,,,,
+ADANIENT.NS,2026-12-30,21,Sell,High,20.6944,2256.0,af5d1c3c5e,2026-12-30 18:39:14,,,,,,,,
+COALINDIA.NS,2026-12-30,21,Overweight,High,60.2746,382.20001220703125,af5d1c3c5e,2026-12-30 18:39:28,,,,,,,,
+HCLTECH.NS,2026-12-30,21,Hold,Medium,46.3889,1399.9000244140625,af5d1c3c5e,2026-12-30 18:39:57,,,,,,,,
+JSWSTEEL.NS,2026-12-30,21,Buy,High,50.5808,1318.9000244140625,af5d1c3c5e,2026-12-30 18:40:27,,,,,,,,
+M&M.NS,2026-12-30,21,Hold,High,42.2601,3457.199951171875,af5d1c3c5e,2026-12-30 18:39:42,,,,,,,,
+TECHM.NS,2026-12-30,21,Hold,Medium,36.4236,905.2999877929688,af5d1c3c5e,2026-12-30 18:40:11,,,,,,,,
